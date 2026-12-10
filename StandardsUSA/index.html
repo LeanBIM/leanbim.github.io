@@ -38,7 +38,13 @@
     .format-card{background:#fff;border:1px solid #e8e3ec;border-radius:20px;padding:30px;box-shadow:0 10px 28px #291a3510}
     .format-card b{display:block;color:#672596;font-size:1.35rem;letter-spacing:-.03em;margin-bottom:6px}
     .format-card p{margin:0;color:#656277}
-    .models-grid{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:22px;margin-top:46px;align-items:stretch}
+    .models{display:grid;gap:28px;margin-top:46px}
+    .model-row{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:stretch}
+    .model-row.flip .model{order:2}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 12px 30px #32134112}
+    .shot{margin:0;background:#fff;border:1px solid #efeaf3;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
+    .shot.wide{grid-column:1/-1}
+    .shot img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
     .model{border-radius:24px;padding:32px;display:flex;flex-direction:column}
     .model .num{font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
     .model h3{font-size:1.6rem;line-height:1.15;letter-spacing:-.035em;margin:10px 0 4px}
@@ -60,7 +66,7 @@
     .footer{background:#111;color:#c5bfca;padding:36px 0;font-size:.9rem}
     .footer .brand{color:#fff}.footer .brand span{color:var(--lime)}
     .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-    @media(max-width:950px){.models-grid{grid-template-columns:1fr}.format-grid{grid-template-columns:1fr}}
+    @media(max-width:950px){.model-row{grid-template-columns:1fr}.model-row.flip .model{order:0}.format-grid{grid-template-columns:1fr}}
     @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav-links a:not(.btn){display:none}.nav-links .btn{padding:10px 15px;font-size:.75rem}.brand{font-size:1rem}.hero{padding:60px 0 56px}.section,.cta-final{padding:72px 0}.model{padding:26px}.takeaway{padding:26px}}
   </style>
 </head>
@@ -83,32 +89,41 @@
     <section class="section" id="modelos"><div class="wrap">
       <span class="eyebrow">Los modelos</span>
       <h2>Tres escalas, un mismo estándar.</h2>
-      <div class="models-grid">
-        <article class="model light">
-          <span class="num">Modelo 01</span>
-          <h3>Vivienda unifamiliar</h3>
-          <p class="type">Residential / Single Family Home</p>
-          <p class="hook">Tu primer proyecto en sistema imperial.</p>
-          <p>Pies, pulgadas y criterio. Configurás el proyecto en imperial desde cero y trabajás una vivienda completa con el flujo real de un estudio americano: Schematic Design, Design Development y Construction Documents, con el checklist de entregables de cada fase.</p>
-          <p>Así tu primer proyecto en imperial lo hacés acá y no en el trabajo.</p>
+      <div class="models">
+        <article class="model-row">
+          <div class="model light">
+            <span class="num">Modelo 01</span>
+            <h3>Vivienda unifamiliar</h3>
+            <p class="type">Residential / Single Family Home</p>
+            <p class="hook">Tu primer proyecto en sistema imperial.</p>
+            <p>Pies, pulgadas y criterio. Configurás el proyecto en imperial desde cero y trabajás una vivienda completa con el flujo real de un estudio americano: Schematic Design, Design Development y Construction Documents, con el checklist de entregables de cada fase.</p>
+            <p>Así tu primer proyecto en imperial lo hacés acá y no en el trabajo.</p>
+          </div>
+          <div class="gallery"><figure class="shot"><img src="img/m01-planta.webp" alt="Plantas de la vivienda unifamiliar en Revit" loading="lazy"></figure><figure class="shot"><img src="img/m01-3d.webp" alt="Vistas 3D de la vivienda unifamiliar" loading="lazy"></figure></div>
         </article>
-        <article class="model dark">
-          <span class="badge">Directo a tu portfolio</span>
-          <span class="num">Modelo 02</span>
-          <h3>Edificio de oficinas</h3>
-          <p class="type">Commercial / Office Building</p>
-          <p class="hook">Más complejidad, más criterio.</p>
-          <p>Hacés un proyecto comercial en imperial con documentación real: floor plans y reflected ceiling plans, power plans con simbología estándar USA, title block profesional con viewports y sheet organization, y schedules con anotación profesional.</p>
-          <p>Es el tipo de proyecto que aparece en las ofertas de trabajo, y te queda en el portfolio como prueba de que ya trabajaste a este nivel.</p>
+        <article class="model-row flip">
+          <div class="model dark">
+            <span class="badge">Directo a tu portfolio</span>
+            <span class="num">Modelo 02</span>
+            <h3>Edificio de oficinas</h3>
+            <p class="type">Commercial / Office Building</p>
+            <p class="hook">Más complejidad, más criterio.</p>
+            <p>Hacés un proyecto comercial en imperial con documentación real: floor plans y reflected ceiling plans, power plans con simbología estándar USA, title block profesional con viewports y sheet organization, y schedules con anotación profesional.</p>
+            <p>Es el tipo de proyecto que aparece en las ofertas de trabajo, y te queda en el portfolio como prueba de que ya trabajaste a este nivel.</p>
+          </div>
+          <div class="gallery"><figure class="shot wide"><img src="img/m02-planta.webp" alt="Planta del edificio de oficinas en Revit" loading="lazy"></figure><figure class="shot "><img src="img/m02-3d-a.webp" alt="Vista 3D del edificio de oficinas" loading="lazy"></figure><figure class="shot "><img src="img/m02-3d-b.webp" alt="Otra vista 3D del edificio de oficinas" loading="lazy"></figure></div>
         </article>
-        <article class="model violet">
-          <span class="badge">El que más te diferencia</span>
-          <span class="num">Modelo 03</span>
-          <h3>Drafting y documentación</h3>
-          <p class="type">Residential / Construction Details</p>
-          <p class="hook">Cualquiera puede modelar. Pocos saben documentar.</p>
-          <p>Creás drafting views y detail views, detalles constructivos en wood framing, especificaciones con nomenclatura CSI, wall sections y floor assemblies, con anotación, keynotes y leyendas.</p>
-          <p>Cuando el estudio te pregunte si sabés documentar, vas a tener el set para mostrarlo.</p>
+        <article class="model-row">
+          <div class="model violet">
+            <span class="badge">El que más te diferencia</span>
+            <span class="num">Modelo 03</span>
+            <h3>Drafting y documentación</h3>
+            <p class="type">Residential / Construction Details</p>
+            <p class="hook">Cualquiera puede modelar. Pocos saben documentar.</p>
+            <p>Creás drafting views y detail views, detalles constructivos en wood framing, especificaciones con nomenclatura CSI, wall sections y floor assemblies, con anotación, keynotes y leyendas.</p>
+            <p>Cuando el estudio te pregunte si sabés documentar, vas a tener el set para mostrarlo.</p>
+          </div>
+          <div class="gallery"><figure class="shot wide"><img src="img/m03-planta.webp" alt="First floor plan de la vivienda con cotas en imperial" loading="lazy"></figure><figure class="shot "><img src="img/m03-3d.webp" alt="Vista 3D de la vivienda" loading="lazy"></figure><figure class="shot "><img src="img/m03-detalle.webp" alt="Wall section con keynotes CSI en wood framing" loading="lazy"></figure></div>
         </article>
       </div>
       <div class="takeaway">Te llevás <span>tres proyectos en sistema imperial</span>, documentados como en Estados Unidos y listos para tu portfolio.</div>
