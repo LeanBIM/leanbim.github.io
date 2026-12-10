@@ -66,12 +66,21 @@
     .footer{background:#111;color:#c5bfca;padding:36px 0;font-size:.9rem}
     .footer .brand{color:#fff}.footer .brand span{color:var(--lime)}
     .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .faq{background:var(--lavender)}
+    .faq-list{margin-top:36px;max-width:900px;border-top:1px solid #ddd1e8}
+    .faq details{padding:20px 0;border-bottom:1px solid #ddd1e8}
+    .faq summary{cursor:pointer;list-style:none;font-weight:800;color:#65248f;font-size:1.12rem;display:flex;justify-content:space-between;gap:16px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:after{content:'+';color:var(--violet);font-size:1.4rem;line-height:1}
+    .faq details[open] summary:after{content:'–'}
+    .faq details p{margin:12px 0 0;color:#5f5d71;max-width:780px}
+    .faq details a{color:var(--violet);font-weight:800}
     @media(max-width:950px){.model-row{grid-template-columns:1fr}.model-row.flip .model{order:0}.format-grid{grid-template-columns:1fr}}
     @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav-links a:not(.btn){display:none}.nav-links .btn{padding:10px 15px;font-size:.75rem}.brand{font-size:1rem}.hero{padding:60px 0 56px}.section,.cta-final{padding:72px 0}.model{padding:26px}.takeaway{padding:26px}}
   </style>
 </head>
 <body>
-  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#modelos">Modelos</a><a href="#formato">Cómo funciona</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero información ↗</a></div></nav></header>
+  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#modelos">Modelos</a><a href="#formato">Cómo funciona</a><a href="#faq">FAQ</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero información ↗</a></div></nav></header>
   <main>
     <section class="hero" id="inicio"><div class="wrap">
       <span class="eyebrow">Módulo BIM US Standards</span>
@@ -144,6 +153,12 @@
       <span class="eyebrow">Quién enseña</span>
       <h2>Soy Lean.</h2>
       <p class="lead">Llevo más de 14 años en BIM, de Drafter a BIM Manager. Trabajé en USA y en proyectos de SOM, Atelier Jean Nouvel y Foster + Partners, entre otros. Contraté a más de 200 BIM Modelers, así que te enseño a documentar como lo pide el que contrata.</p>
+    </div></section>
+
+    <section class="section faq" id="faq"><div class="wrap">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Respuestas claras, sin vueltas.</h2>
+      <div class="faq-list"><details><summary>¿Es un curso de Revit desde cero?</summary><p>No. Es para arquitectos que ya aprendieron Revit. Acá aprendés a usarlo con el estándar, el sistema de medidas y la documentación de los estudios de Estados Unidos.</p></details><details><summary>¿Necesito saber el sistema imperial?</summary><p>No. En el Modelo 01 configurás el proyecto en imperial desde cero y trabajás con pies y pulgadas de principio a fin.</p></details><details><summary>¿Cómo es la cursada?</summary><p>El contenido está grabado y avanzás a tu ritmo. Una vez por semana nos juntamos en vivo para resolver dudas y revisar tus avances.</p></details><details><summary>¿Cuánto dura?</summary><p>Tenés 60 días para completar los tres modelos.</p></details><details><summary>¿Qué me llevo al terminar?</summary><p>Tres proyectos en sistema imperial, documentados como en Estados Unidos y listos para tu portfolio.</p></details><details><summary>¿Tengo que hacer BIM REMOTO™ para sumarme?</summary><p>No, podés hacer solo el módulo. Igual te recomiendo hacer los dos: <a href="/">BIM REMOTO™</a> te acompaña para que esos proyectos lleguen a tu portfolio, tu LinkedIn y tu CV.</p></details><details><summary>¿Necesito hablar inglés?</summary><p>No. Para el módulo no pedimos un nivel de inglés.</p></details><details><summary>¿Cuánto cuesta?</summary><p>Escribime por WhatsApp y te cuento el valor y cómo sumarte.</p></details></div>
     </div></section>
 
     <section class="cta-final" id="contacto"><div class="wrap">
