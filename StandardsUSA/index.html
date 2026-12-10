@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#61228f">
+  <meta name="description" content="Módulo BIM US Standards: tres proyectos en Revit, en sistema imperial y con el estándar de los estudios de Estados Unidos.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Módulo BIM US Standards | BIM REMOTO™">
+  <meta property="og:description" content="Documentá como un estudio de Estados Unidos. Tres modelos en sistema imperial, listos para tu portfolio.">
+  <title>Módulo BIM US Standards | BIM REMOTO™</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--violet:#812bc0;--violet-dark:#61228f;--lavender:#f5effb;--lime:#d6ed42;--ink:#111;--muted:#626176;--line:#e9e3ed;--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:var(--ink);font-family:'Manrope',Arial,sans-serif;line-height:1.6;font-size:16px}
+    a{color:inherit}
+    .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+    .eyebrow{display:inline-block;color:var(--violet);font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+    .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--violet);color:#fff;border-radius:999px;padding:16px 28px;box-shadow:0 13px 28px #7125a944;font-weight:800;transition:.2s}
+    .btn:hover{background:#68219d;transform:translateY(-2px)}
+    .topbar{position:sticky;top:0;z-index:10;background:#ffffffed;padding:14px 0;border-bottom:1px solid #eee9f1;backdrop-filter:blur(14px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{color:var(--violet-dark);letter-spacing:-.03em;font-size:1.25rem;font-weight:800;text-decoration:none}.brand span{color:var(--violet)}
+    .nav-links{display:flex;align-items:center;gap:26px}.nav-links a{color:#7629a8;font-weight:800;text-decoration:none}.nav-links .btn{color:#fff;padding:12px 22px}
+    .hero{padding:96px 0 84px;background:radial-gradient(ellipse at 84% 25%,#eee1f7 0,transparent 45%),radial-gradient(ellipse at 8% 88%,#f5f9df 0,transparent 38%),#fff}
+    .hero h1{font-size:clamp(2.8rem,6.4vw,6rem);font-weight:800;line-height:1.08;letter-spacing:-.025em;margin:20px 0 26px;max-width:1100px}
+    .hero h1 em{display:inline-block;background:var(--violet);color:#fff;padding:0 .13em .07em;border-radius:13px;font-style:normal}
+    .hero p{color:#5f5d71;max-width:820px;font-size:clamp(1.05rem,1.55vw,1.3rem);margin:0 0 30px}
+    .section{padding:104px 0}
+    .section h2{font-weight:800;color:#642293;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2.2rem,4.6vw,4rem);margin:12px 0 18px;max-width:950px}
+    .lead{font-size:1.2rem;color:#646277;max-width:860px;margin:0}
+    .lead a{color:var(--violet);font-weight:800}
+    .fit{background:var(--lavender)}
+    .format-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:40px}
+    .format-card{background:#fff;border:1px solid #e8e3ec;border-radius:20px;padding:30px;box-shadow:0 10px 28px #291a3510}
+    .format-card b{display:block;color:#672596;font-size:1.35rem;letter-spacing:-.03em;margin-bottom:6px}
+    .format-card p{margin:0;color:#656277}
+    .models-grid{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:22px;margin-top:46px;align-items:stretch}
+    .model{border-radius:24px;padding:32px;display:flex;flex-direction:column}
+    .model .num{font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+    .model h3{font-size:1.6rem;line-height:1.15;letter-spacing:-.035em;margin:10px 0 4px}
+    .model .type{font-size:.9rem;font-weight:700;margin:0 0 18px}
+    .model .hook{font-weight:800;font-size:1.08rem;margin:0 0 10px}
+    .model p{margin:0 0 12px}
+    .model.light{background:#fff;border:1px solid var(--line);color:#2a2530}.model.light .num,.model.light .type{color:#8a8598}.model.light h3{color:#65248f}
+    .model.dark{background:#100d14;color:#e0dce6;box-shadow:0 18px 35px #54207520}.model.dark .num{color:#9d97a3}.model.dark h3,.model.dark .hook{color:var(--lime)}.model.dark .type{color:#b9b2c0}
+    .model.violet{background:var(--violet);color:#f4ecfa;box-shadow:0 20px 40px #61228f30}.model.violet .num{color:#e3cdf3}.model.violet h3,.model.violet .hook{color:var(--lime)}.model.violet .type{color:#e3cdf3}
+    .badge{align-self:flex-start;background:var(--lime);color:#251b2c;font-weight:800;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 12px;margin-bottom:16px}
+    .takeaway{background:#111;color:#fff;border-radius:22px;padding:34px 38px;margin-top:40px;font-size:clamp(1.2rem,2.3vw,1.9rem);font-weight:800;letter-spacing:-.03em;line-height:1.3}
+    .takeaway span{color:var(--lime)}
+    .teacher{background:var(--lavender)}
+    .cta-final{background:linear-gradient(135deg,#812bc0,#61228f);color:#fff;padding:104px 0}
+    .cta-final .eyebrow{color:var(--lime)}
+    .cta-final h2{font-weight:800;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2.2rem,4.6vw,3.8rem);margin:12px 0 16px;max-width:900px}
+    .cta-final p{color:#f0e8f6;font-size:1.15rem;margin:0 0 30px}
+    .cta-final .btn{background:var(--lime);color:#251b2c;box-shadow:none}
+    .footer{background:#111;color:#c5bfca;padding:36px 0;font-size:.9rem}
+    .footer .brand{color:#fff}.footer .brand span{color:var(--lime)}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    @media(max-width:950px){.models-grid{grid-template-columns:1fr}.format-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav-links a:not(.btn){display:none}.nav-links .btn{padding:10px 15px;font-size:.75rem}.brand{font-size:1rem}.hero{padding:60px 0 56px}.section,.cta-final{padding:72px 0}.model{padding:26px}.takeaway{padding:26px}}
+  </style>
+</head>
+<body>
+  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#modelos">Modelos</a><a href="#formato">Cómo funciona</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero información ↗</a></div></nav></header>
+  <main>
+    <section class="hero" id="inicio"><div class="wrap">
+      <span class="eyebrow">Módulo BIM US Standards</span>
+      <h1>Documentá como un estudio de <em>Estados Unidos.</em></h1>
+      <p>Hacés tres proyectos en Revit, en sistema imperial y con el estándar que usan los estudios americanos. Terminás con un set de documentación para mostrar en tu portfolio y en cada entrevista.</p>
+      <a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero información del módulo ↗</a>
+    </div></section>
+
+    <section class="section fit" id="para-quien"><div class="wrap">
+      <span class="eyebrow">Para quién es</span>
+      <h2>Para arquitectos que aprendieron Revit.</h2>
+      <p class="lead">Si ya aprendiste Revit y querés trabajar para estudios de Estados Unidos, este módulo es para vos. Te recomiendo hacerlo con el acompañamiento de <a href="/">BIM REMOTO™</a>.</p>
+    </div></section>
+
+    <section class="section" id="modelos"><div class="wrap">
+      <span class="eyebrow">Los modelos</span>
+      <h2>Tres escalas, un mismo estándar.</h2>
+      <div class="models-grid">
+        <article class="model light">
+          <span class="num">Modelo 01</span>
+          <h3>Vivienda unifamiliar</h3>
+          <p class="type">Residential / Single Family Home</p>
+          <p class="hook">Tu primer proyecto en sistema imperial.</p>
+          <p>Pies, pulgadas y criterio. Configurás el proyecto en imperial desde cero y trabajás una vivienda completa con el flujo real de un estudio americano: Schematic Design, Design Development y Construction Documents, con el checklist de entregables de cada fase.</p>
+          <p>Así tu primer proyecto en imperial lo hacés acá y no en el trabajo.</p>
+        </article>
+        <article class="model dark">
+          <span class="badge">Directo a tu portfolio</span>
+          <span class="num">Modelo 02</span>
+          <h3>Edificio de oficinas</h3>
+          <p class="type">Commercial / Office Building</p>
+          <p class="hook">Más complejidad, más criterio.</p>
+          <p>Hacés un proyecto comercial en imperial con documentación real: floor plans y reflected ceiling plans, power plans con simbología estándar USA, title block profesional con viewports y sheet organization, y schedules con anotación profesional.</p>
+          <p>Es el tipo de proyecto que aparece en las ofertas de trabajo, y te queda en el portfolio como prueba de que ya trabajaste a este nivel.</p>
+        </article>
+        <article class="model violet">
+          <span class="badge">El que más te diferencia</span>
+          <span class="num">Modelo 03</span>
+          <h3>Drafting y documentación</h3>
+          <p class="type">Residential / Construction Details</p>
+          <p class="hook">Cualquiera puede modelar. Pocos saben documentar.</p>
+          <p>Creás drafting views y detail views, detalles constructivos en wood framing, especificaciones con nomenclatura CSI, wall sections y floor assemblies, con anotación, keynotes y leyendas.</p>
+          <p>Cuando el estudio te pregunte si sabés documentar, vas a tener el set para mostrarlo.</p>
+        </article>
+      </div>
+      <div class="takeaway">Te llevás <span>tres proyectos en sistema imperial</span>, documentados como en Estados Unidos y listos para tu portfolio.</div>
+    </div></section>
+
+    <section class="section fit" id="formato"><div class="wrap">
+      <span class="eyebrow">Cómo funciona</span>
+      <h2>A tu ritmo, con revisión cada semana.</h2>
+      <div class="format-grid">
+        <div class="format-card"><b>Contenido grabado</b><p>Avanzás con los tres modelos a tu ritmo, cuando te quede cómodo.</p></div>
+        <div class="format-card"><b>Un encuentro semanal</b><p>Una vez por semana nos juntamos en vivo para resolver dudas y revisar tus avances.</p></div>
+        <div class="format-card"><b>60 días</b><p>Tenés 60 días para completar los tres modelos.</p></div>
+        <div class="format-card"><b>Con BIM REMOTO™</b><p>Si lo sumás al acompañamiento de BIM REMOTO™, esos proyectos van directo a tu portfolio, tu LinkedIn y tu CV.</p></div>
+      </div>
+    </div></section>
+
+    <section class="section" id="quien-ensena"><div class="wrap">
+      <span class="eyebrow">Quién enseña</span>
+      <h2>Soy Lean.</h2>
+      <p class="lead">Llevo más de 14 años en BIM, de Drafter a BIM Manager. Trabajé en USA y en proyectos de SOM, Atelier Jean Nouvel y Foster + Partners, entre otros. Contraté a más de 200 BIM Modelers, así que te enseño a documentar como lo pide el que contrata.</p>
+    </div></section>
+
+    <section class="cta-final" id="contacto"><div class="wrap">
+      <span class="eyebrow">Tu siguiente paso</span>
+      <h2>¿Querés sumar el estándar de Estados Unidos a tu portfolio?</h2>
+      <p>Escribime por WhatsApp y te cuento cómo funciona el módulo.</p>
+      <a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero información del módulo ↗</a>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">BIM <span>REMOTO™</span></a><span>© 2026 BIM REMOTO™. Todos los derechos reservados.</span></div></footer>
+</body>
+</html>
