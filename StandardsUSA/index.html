@@ -78,6 +78,23 @@
     @media(max-width:950px){.model-row{grid-template-columns:1fr}.model-row.flip .model{order:0}.format-grid{grid-template-columns:1fr}}
     @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav-links a:not(.btn){display:none}.nav-links .btn{padding:10px 15px;font-size:.75rem}.brand{font-size:1rem}.hero{padding:60px 0 56px}.section,.cta-final{padding:72px 0}.model{padding:26px}.takeaway{padding:26px}}
   </style>
+<!-- Meta Pixel: BIM Remoto - Landing -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1675393350734034');
+fbq('track', 'PageView');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+  if (a) fbq('track', 'Contact');
+});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1675393350734034&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
 </head>
 <body>
   <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#modelos">Modelos</a><a href="#formato">Cómo funciona</a><a href="#faq">FAQ</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero información ↗</a></div></nav></header>
