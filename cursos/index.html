@@ -31,6 +31,7 @@ main{padding:20px 16px}
 @media(max-width:900px){.player{grid-template-columns:minmax(0,1fr)}}
 .video{aspect-ratio:16/9;background:#100d14;border-radius:6px;overflow:hidden}
 .video iframe{width:100%;height:100%;border:0;display:block}
+.cc{margin:10px 0 0;font-size:14px;color:var(--mute)}.cc b{color:var(--ink)}
 .now h2{font:800 24px/1.15 Manrope,sans-serif;margin:16px 0 2px}
 .now .en{color:var(--mute);font-size:14px;margin:0}
 .ctr{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
@@ -84,13 +85,13 @@ const all=flat(c);let cur=Math.min(get("actual-"+c.id)||0,all.length-1),seen=get
 document.title=c.titulo+" · BIM Remoto";
 $("app").innerHTML=`<div class="player"><section>
 <div class="video"><iframe id="vid" allow="autoplay; fullscreen" allowfullscreen title="Video de la clase"></iframe></div>
-<div class="now"><h2 id="t"></h2><p class="en" id="en"></p></div>
+${c.idioma=="en"?`<p class="cc">💬 ¿Subtítulos? Tocá <b>CC</b> en la esquina inferior derecha del video.</p>`:""}<div class="now"><h2 id="t"></h2><p class="en" id="en"></p></div>
 <div class="ctr"><button id="prev">← Anterior</button><button id="mark"></button><button id="next" class="pri">Siguiente clase →</button><a class="btn" id="dlv" target="_blank" rel="noopener">⤓ Descargar este video</a></div>
 <div class="box"><h3>Archivos para practicar</h3><div class="dl">${c.archivos.map(a=>`<a class="btn" href="${esc(a.u)}" target="_blank" rel="noopener">⤓ ${esc(a.t)}</a>`).join("")}</div>
 <p class="note">Bajalos una vez antes de empezar y tenelos a mano en tu compu.</p></div>
 <div class="box"><h3>Cómo usar este curso</h3><ol>
 <li>Seguí las clases en orden. Empezá por la primera que no tenga tilde.</li>
-${c.idioma=="en"?"<li>Los videos están en inglés. Debajo de cada uno tenés el título en castellano. Si se te complica, bajá la velocidad desde el engranaje del video.</li>":""}
+${c.idioma=="en"?"<li>Los videos están en inglés. Para ver subtítulos, tocá el botón CC abajo a la derecha del video. Si no lo ves, pasá el mouse por el video o tocá el engranaje y elegí Subtítulos. Desde el engranaje también podés bajar la velocidad.</li>":""}
 <li>Abrí Revit y hacé lo mismo que el video, en paralelo. Mirarlo sin practicar no sirve.</li>
 <li>Al terminar, tocá "Marcar como vista" y pasa sola a la siguiente.</li></ol>
 <p class="note">Si un video no carga, tocá "Descargar este video" y miralo desde tu compu.</p></div>
