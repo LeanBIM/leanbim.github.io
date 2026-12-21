@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BIM Modeler USA</title>
+  <meta name="claude:search" content="Landing simple de un programa para arquitectos que aprendieron Revit y quieren trabajar remoto como BIM Modeler para Estados Unidos. Muestra video, casos, etapas, los modelos a documentar, precio y preguntas frecuentes, con botones a WhatsApp. Estética violeta, lima y lavanda con tipografía Manrope.">
+  <meta name="theme-color" content="#61228f">
+  <meta name="description" content="Si aprendiste Revit, te enseño a documentar como en Estados Unidos y a posicionarte para conseguir trabajo como BIM Modeler en USA.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--violet:#812bc0;--violet-dark:#61228f;--lavender:#f5effb;--lime:#d6ed42;--ink:#111;--muted:#626176;--line:#e9e3ed;--max:1240px}
+    *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:var(--ink);font-family:'Manrope',Arial,sans-serif;line-height:1.6;font-size:16px;overflow-x:clip}
+    a{color:inherit}
+    .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+    .eyebrow{display:inline-block;color:var(--violet);font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+    .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--violet);color:#fff;border-radius:999px;padding:16px 28px;box-shadow:0 13px 28px #7125a944;font-weight:800;transition:.2s}
+    .btn:hover{background:#68219d;transform:translateY(-2px)}
+    .btn.lime{background:var(--lime);color:#1d1522;box-shadow:0 13px 28px #00000030}.btn.lime:hover{background:#c9e030}
+    .btn.ghost{background:#fff;color:var(--violet-dark);border:2px solid var(--violet);box-shadow:none}
+    .topbar{position:sticky;top:0;z-index:10;background:#ffffffed;padding:14px 0;border-bottom:1px solid #eee9f1;backdrop-filter:blur(14px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{color:var(--violet-dark);letter-spacing:-.03em;font-size:1.25rem;font-weight:800;text-decoration:none}.brand span{color:var(--violet)}
+    .nav-links{display:flex;align-items:center;gap:26px}.nav-links a{color:#7629a8;font-weight:800;text-decoration:none}.nav-links .btn{color:#fff;padding:12px 22px}
+    .hero{padding:88px 0 84px;background:radial-gradient(ellipse at 84% 25%,#eee1f7 0,transparent 45%),radial-gradient(ellipse at 8% 88%,#f5f9df 0,transparent 38%),#fff}
+    .hero h1{font-size:clamp(2.2rem,5vw,4.6rem);font-weight:800;line-height:1.08;letter-spacing:-.025em;margin:20px 0 26px;max-width:1150px}
+    .hero h1 em{display:inline-block;background:var(--violet);color:#fff;padding:0 .13em .07em;border-radius:13px;font-style:normal}
+    .hero p{color:#5f5d71;max-width:820px;font-size:clamp(1.1rem,1.7vw,1.4rem);margin:0 0 30px}
+    .vsl{max-width:960px;margin:8px 0 30px}.vsl iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:22px;background:#17121b;box-shadow:0 20px 48px #54207526}
+    .section{padding:96px 0}
+    .section h2{font-weight:800;color:#642293;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2rem,4.2vw,3.6rem);margin:12px 0 18px;max-width:950px}
+    .lead{font-size:1.2rem;color:#646277;max-width:860px;margin:0 0 14px}
+    .lav{background:var(--lavender)}
+    .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+    .card{background:#fff;border:1px solid #e8e3ec;border-radius:20px;padding:30px;box-shadow:0 10px 28px #291a3510}
+    .card b{display:block;color:#672596;font-size:1.3rem;letter-spacing:-.03em;margin-bottom:6px}
+    .card p{margin:0;color:#656277}
+    .step{font-weight:800;color:var(--violet);font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+    .stories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:36px}
+    .story{background:#fff;border:1px solid #e8e0ee;border-radius:19px;box-shadow:0 12px 26px #3514420d;padding:24px;display:flex;flex-direction:column;min-height:200px}
+    .stars{color:#832bc0;letter-spacing:.12em}
+    .story blockquote{font-weight:700;font-size:1.2rem;line-height:1.45;letter-spacing:-.02em;color:#27222d;margin:14px 0 22px}
+    .story cite{margin-top:auto;color:var(--muted);font-size:.85rem;font-style:normal}
+    .video-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:30px;align-items:start}
+    .video-card{background:#fff;border:1px solid #e8e0ee;border-radius:18px;padding:12px;box-shadow:0 12px 26px #3514420d}
+    .video-card iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:11px;background:#17121b}
+    .video-title{margin:9px 3px 1px;color:#632190;font-weight:800;font-size:.95rem}
+    .socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    .socials a{display:inline-flex;align-items:center;min-height:44px;padding:10px 22px;border-radius:999px;border:2px solid var(--violet);color:var(--violet-dark);font-weight:800;text-decoration:none;background:#fff}
+    .socials a:hover{background:var(--violet);color:#fff}
+    .live{background:var(--violet);color:#f4ecfa;border-radius:24px;padding:36px 38px;margin-top:28px}
+    .live b{display:block;color:var(--lime);font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:-.03em;line-height:1.2;margin-bottom:8px}
+    .live p{margin:0;font-size:1.1rem}
+    .big{font-size:clamp(1.4rem,2.8vw,2.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.3;color:#2a2530;max-width:1000px;margin:0}
+    .big span{color:var(--violet)}
+    .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:40px}
+    .stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:0 10px 26px #291a3510}
+    .stat b{display:block;font-size:clamp(1.9rem,3.4vw,2.8rem);font-weight:800;color:var(--violet-dark);letter-spacing:-.04em;line-height:1}
+    .stat span{display:block;color:var(--muted);font-weight:700;margin-top:8px}
+    .stages{display:grid;gap:22px;margin-top:40px}
+    .stage{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border-radius:26px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 34px #32134114}
+    .stage .main{background:#fff;padding:36px}
+    .stage .main .step{display:block;margin-bottom:6px}
+    .stage h3{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.035em;line-height:1.12;color:#5c2085;margin:0 0 14px}
+    .stage .main p{margin:0;color:#4f4c5e;font-size:1.06rem}
+    .stage .get{background:#100d14;color:#e0dce6;padding:36px;display:flex;flex-direction:column;justify-content:center}
+    .stage:nth-child(2) .get{background:var(--violet);color:#f4ecfa}
+    .stage .get small{color:var(--lime);font-weight:800;letter-spacing:.1em;text-transform:uppercase;font-size:.8rem}
+    .stage .get p{margin:10px 0 0;font-size:1.15rem;font-weight:700;line-height:1.45}
+    .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px}
+    .price{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .after{margin-top:36px}
+    .models{display:grid;gap:28px;margin-top:46px}
+    .model{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:22px;align-items:stretch}
+    .model.flip .box{order:2}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 12px 30px #32134112}
+    .shot{margin:0;background:#fff;border:1px solid #efeaf3;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
+    .shot.wide{grid-column:1/-1}
+    .shot img{display:block;width:100%;height:auto;max-height:320px;object-fit:contain}
+    .box{border-radius:24px;padding:32px;display:flex;flex-direction:column;justify-content:center}
+    .box .num{font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+    .box h3{font-size:1.6rem;line-height:1.15;letter-spacing:-.035em;margin:10px 0 14px}
+    .box p{margin:0}
+    .box.dark{background:#100d14;color:#e0dce6}.box.dark .num{color:#9d97a3}.box.dark h3{color:var(--lime)}
+    .box.violet{background:var(--violet);color:#f4ecfa}.box.violet .num{color:#e3cdf3}.box.violet h3{color:var(--lime)}
+    .takeaway{background:#111;color:#fff;border-radius:22px;padding:34px 38px;margin-top:40px;font-size:clamp(1.2rem,2.3vw,1.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.35}
+    .takeaway span{color:var(--lime)}
+    .price{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:40px}
+    .plan{background:#fff;border:1px solid var(--line);border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:12px}
+    .plan.main{border:2px solid var(--violet);box-shadow:0 20px 40px #61228f22}
+    .plan .amount{font-size:3rem;font-weight:800;color:var(--violet-dark);letter-spacing:-.04em;line-height:1}
+    .plan .amount small{font-size:1rem;color:var(--muted);font-weight:700}
+    .plan p{margin:0;color:#656277}
+    .plan .btn{align-self:flex-start;margin-top:8px}
+    details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin-top:12px}
+    summary{font-weight:800;color:#5c2085;cursor:pointer;font-size:1.08rem}
+    details p{margin:12px 0 0;color:#5f5d71}
+    .cta-final{background:linear-gradient(135deg,#812bc0,#61228f);color:#fff;padding:96px 0}
+    .cta-final h2{font-weight:800;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2.1rem,4.4vw,3.6rem);margin:0 0 16px;max-width:900px}
+    .cta-final p{font-size:1.2rem;color:#eadcf5;max-width:760px;margin:0 0 30px}
+    footer{padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
+    @media(max-width:900px){.stage{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.grid3,.price,.model,.stories,.video-row{grid-template-columns:minmax(0,1fr)}.model.flip .box{order:0}.nav-links a:not(.btn){display:none}.wrap{width:calc(100% - 36px)}.section{padding:72px 0}}
+  </style>
+<!-- Meta Pixel: BIM Remoto - Landing -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1675393350734034');
+fbq('track', 'PageView');
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[href*="wa.me"]');
+  if (a) fbq('track', 'Contact');
+});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=1675393350734034&ev=PageView&noscript=1"/></noscript>
+<!-- End Meta Pixel -->
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <a class="brand" href="#">BIM Modeler <span>USA</span></a>
+  <nav class="nav-links"><a href="#etapas2">Las etapas</a><a href="#modelos">Los modelos</a><a href="#faq">Preguntas</a><a class="btn" href="#precio">Estoy listo</a></nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <h1>Documentá y posicionate como <em>BIM Modeler remoto</em> para Estados Unidos.</h1>
+  <p>Si aprendiste Revit, tu próximo paso no es otro curso de Revit: es aprender a documentar y posicionarte para Estados Unidos.</p>
+  <div class="vsl"><iframe src="https://www.youtube-nocookie.com/embed/R1Z6u-k14rk" title="Así funciona" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+  <a class="btn" href="https://wa.me/5491164506667?text=LISTO" target="_blank" rel="noopener">Estoy listo, quiero arrancar →</a>
+  <div class="stats">
+    <div class="stat"><b>+200</b><span>BIM Modelers contratados</span></div>
+    <div class="stat"><b>+30</b><span>arquitectos acompañados</span></div>
+    <div class="stat"><b>+15</b><span>años en la industria</span></div>
+    <div class="stat"><b>6</b><span>meses de acceso</span></div>
+  </div>
+</div></section>
+
+<section class="section lav"><div class="wrap">
+  <span class="eyebrow">¿Te pasa esto?</span>
+  <h2>Lo que te falta no es más Revit, es el camino</h2>
+  <p class="lead">Aprendiste Revit, quizás hiciste un curso o un diplomado BIM, y sabés modelar. Pero cuando mirás las búsquedas de Estados Unidos no sabés si lo que hacés es lo que piden, no sabés qué mostrar y no sabés por dónde empezar. Es normal: nadie te enseñó esa parte.</p>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="eyebrow">Casos</span>
+  <h2>Ya trabajan como BIM Modeler remoto</h2>
+  <div class="stories">
+    <article class="story"><span class="stars">★★★★★</span><blockquote>“Me ayudaste a armarme. Usé toda la experiencia para conseguir trabajo como contractor.”</blockquote><cite>Arquitecto · Argentina → US</cite></article>
+    <article class="story"><span class="stars">★★★★★</span><blockquote>“Venía tirando currículum y nada. En menos de un mes conseguí el laburo.”</blockquote><cite>Arquitecta · Argentina → US</cite></article>
+    <article class="story"><span class="stars">★★★★★</span><blockquote>“No soy experto en Revit ni hablo inglés perfecto, pero decidí quitarme el miedo. Las oportunidades siguen llegando.”</blockquote><cite>Arquitecto · US → US</cite></article>
+    <article class="story"><span class="stars">★★★★★</span><blockquote>“Nunca me imaginé que iban a depositarme en dólares.”</blockquote><cite>Arquitecta · México → Argentina</cite></article>
+    <article class="story"><span class="stars">★★★★★</span><blockquote>“Fue gracias a LinkedIn que salió la oportunidad.”</blockquote><cite>Arquitecto · Chile → US</cite></article>
+    <article class="story"><span class="stars">★★★★★</span><blockquote>“Arranqué trabajando para España sin saber inglés. Por fin empecé a aplicar lo que había estudiado.”</blockquote><cite>Arquitecta · Argentina → España</cite></article>
+  </div>
+  <div class="video-row">
+    <article class="video-card"><iframe src="https://www.youtube-nocookie.com/embed/VI4Km8PIaag" title="Caso: Arquitecta · México → Argentina" loading="lazy" allowfullscreen></iframe><p class="video-title">Arquitecta · México → Argentina</p></article>
+    <article class="video-card"><iframe src="https://www.youtube-nocookie.com/embed/WWu-hZvtg2I" title="Caso: Caso de éxito" loading="lazy" allowfullscreen></iframe><p class="video-title">Caso de éxito</p></article>
+    <article class="video-card"><iframe src="https://www.youtube-nocookie.com/embed/M9bTQ4tQ3P0" title="Caso: Arquitecta · Argentina → US" loading="lazy" allowfullscreen></iframe><p class="video-title">Arquitecta · Argentina → US</p></article>
+    <article class="video-card"><iframe src="https://www.youtube-nocookie.com/embed/9fs9Kb_AoTs" title="Caso: Arquitecta · Argentina → España" loading="lazy" allowfullscreen></iframe><p class="video-title">Arquitecta · Argentina → España</p></article>
+  </div>
+  <div class="after"><a class="btn" href="https://wa.me/5491164506667?text=LISTO" target="_blank" rel="noopener">Quiero ser el próximo caso →</a></div>
+</div></section>
+
+<section class="section lav"><div class="wrap">
+  <span class="eyebrow">Quién te enseña</span>
+  <h2>Me tocó estar de los dos lados del mostrador</h2>
+  <p class="lead">Me contrataron como BIM Modeler y después contraté a más de 200. Este es el camino que me hubiera gustado conocer cuando empecé.</p>
+  <p class="lead">Mirá mi contenido:</p>
+  <div class="socials">
+    <a href="https://www.instagram.com/soyleanbim" target="_blank" rel="noopener">Instagram</a>
+    <a href="#" target="_blank" rel="noopener">YouTube</a>
+    <a href="#" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="#" target="_blank" rel="noopener">TikTok</a>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="eyebrow">Qué te llevás</span>
+  <h2>Todo para avanzar a tu ritmo</h2>
+  <p class="lead">3 etapas con clases armadas para que avances a tu ritmo, un set de planos completo de USA como referencia, un proyecto para documentar en Revit y encuentros en vivo cada 15 días.</p>
+  <div class="live"><b>Encuentros en vivo cada 15 días</b><p>Nos juntamos en vivo para que me consultes lo que necesites y no te quedes trabado.</p></div>
+</div></section>
+
+<section class="section lav" id="etapas"><div class="wrap">
+  <p class="big">La mayoría de los cursos te enseñan el software y ahí terminan. <span>Acá aprendés a usarlo como en Estados Unidos y a mostrarlo para que te encuentren.</span></p>
+</div></section>
+
+<section class="section" id="etapas2"><div class="wrap">
+  <span class="eyebrow">Las etapas</span>
+  <h2>3 etapas, de aprender Revit a que te encuentren</h2>
+  <div class="stages">
+    <div class="stage"><div class="main"><span class="step">Etapa 1</span><h3>Entendé el mundo BIM</h3><p>Qué diferencia a un arquitecto que usa Revit de un BIM Modeler, el idioma BIM y todas las formas de trabajar. Aprendés a elegir la correcta para vos.</p></div><div class="get"><small>Te llevás</small><p>Tu camino elegido y un plan de trabajo para los próximos 6 meses.</p></div></div>
+    <div class="stage"><div class="main"><span class="step">Etapa 2</span><h3>Aprendé US Standards con Revit</h3><p>Pies y pulgadas sin miedo, cómo se entrega un proyecto en USA (SD, DD y CD), los códigos IBC, IRC y ADA y un set de planos completo de referencia.</p></div><div class="get"><small>Te llevás</small><p>Un proyecto documentado como en Estados Unidos, listo para tu portfolio.</p></div></div>
+    <div class="stage"><div class="main"><span class="step">Etapa 3</span><h3>Posicionate remoto</h3><p>Armás tu LinkedIn para que te encuentren como BIM Modeler remoto.</p></div><div class="get"><small>Te llevás</small><p>Tu LinkedIn al 100%.</p></div></div>
+  </div>
+  <div class="after"><a class="btn" href="https://wa.me/5491164506667?text=LISTO" target="_blank" rel="noopener">Me sumo →</a></div>
+</div></section>
+
+<section class="section lav" id="modelos"><div class="wrap">
+  <span class="eyebrow">El proyecto</span>
+  <h2>Lo que vas a documentar</h2>
+  <p class="lead">Un proyecto para afianzar lo que sabés, documentado como en Estados Unidos.</p>
+  <div class="models">
+    <div class="model">
+      <div class="box violet"><span class="num">El proyecto</span><h3>Del modelo al set de planos</h3><p>Plantas, cortes y vistas, documentados como en Estados Unidos.</p></div>
+      <div class="gallery">
+        <figure class="shot"><img src="img/m01-3d.webp" alt="Modelo 3D del proyecto" loading="lazy"></figure>
+        <figure class="shot"><img src="img/m01-planta.webp" alt="Planta del proyecto" loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="model flip">
+      <div class="box dark"><span class="num">Los detalles</span><h3>Lo que piden allá</h3><p>Las etapas SD, DD y CD, los códigos IBC, IRC y ADA, pies y pulgadas, láminas y title block.</p></div>
+      <div class="gallery">
+        <figure class="shot"><img src="img/m03-detalle.webp" alt="Detalle constructivo en plano" loading="lazy"></figure>
+        <figure class="shot"><img src="img/m03-planta.webp" alt="Planta del modelo de detalles" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+  <div class="after"><a class="btn" href="https://wa.me/5491164506667?text=LISTO" target="_blank" rel="noopener">Quiero documentar así →</a></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <span class="eyebrow">Qué vas a lograr</span>
+  <div class="takeaway">En 6 meses pasás de "aprendí Revit" a tener <span>un proyecto documentado con el estándar de USA</span> y <span>un LinkedIn que te hace encontrable.</span></div>
+</div></section>
+
+<section class="section lav"><div class="wrap">
+  <span class="eyebrow">¿Es para vos?</span>
+  <div class="grid2">
+    <div class="card"><b>Es para vos si...</b><p>Aprendiste Revit, querés trabajar remoto como BIM Modeler para Estados Unidos y tenés ganas de dedicarle unas horas por semana.</p></div>
+    <div class="card"><b>No es para vos si...</b><p>Nunca abriste Revit y buscás aprenderlo desde cero, o esperás que alguien te consiga el trabajo sin que salgas a buscarlo.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="precio"><div class="wrap">
+  <span class="eyebrow">Inversión</span>
+  <h2>Pagá en dólares o en pesos</h2>
+  <p class="lead">Incluye el programa completo y los encuentros en vivo cada 15 días.</p>
+  <div class="price">
+    <div class="plan main">
+      <span class="step">En dólares</span>
+      <div class="amount">USD 300</div>
+      <p>En un pago, o en 3 cuotas de USD 110.</p>
+      <a class="btn" href="https://wa.me/5491164506667?text=LISTO%2C%20pago%20en%20d%C3%B3lares" target="_blank" rel="noopener">Estoy listo, pago en dólares →</a>
+    </div>
+    <div class="plan">
+      <span class="step">En pesos con Mercado Pago</span>
+      <div class="amount">ARS 540.000</div>
+      <p>En un pago, o en 3 cuotas sin interés de ARS 210.000.</p>
+      <a class="btn ghost" href="https://wa.me/5491164506667?text=LISTO%2C%20pago%20en%20pesos" target="_blank" rel="noopener">Estoy listo, pago en pesos →</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="section lav" id="faq"><div class="wrap">
+  <span class="eyebrow">Preguntas frecuentes</span>
+  <h2>Lo que más me preguntan</h2>
+  <details><summary>¿Necesito saber inglés?</summary><p>No. El programa está armado para introducirte en español.</p></details>
+  <details><summary>¿Necesito saber Revit?</summary><p>Sí. Está pensado para los que hicieron un curso, se formaron o ya usan la herramienta. Si sentís dudas y necesitás reforzar, hablame y te damos un curso de 20 horas para repasar todo lo necesario.</p></details>
+  <details><summary>¿Necesito experiencia?</summary><p>Para este programa no es necesaria. Va a ser tu puntapié, y la idea es que lo apliques a tu experiencia.</p></details>
+  <details><summary>¿Cuánto tiempo le tengo que dedicar?</summary><p>Está planeado en módulos: con 2 horas por semana avanzás.</p></details>
+  <details><summary>¿Cuánto dura el acceso?</summary><p>6 meses, para que avances a tu ritmo y me consultes en los encuentros.</p></details>
+  <details><summary>¿Me garantizás el trabajo?</summary><p>Te doy el sistema, mis más de 15 años de experiencia en la industria y las actualizaciones. El trabajo depende de vos, de tus ganas y de tu esfuerzo.</p></details>
+  <details><summary>¿Cómo empiezo?</summary><p>Elegís si pagás en dólares o en pesos y hablamos por WhatsApp para arrancar.</p></details>
+</div></section>
+
+<section class="cta-final"><div class="wrap">
+  <h2>Ya aprendiste Revit. Ahora aprendé a usarlo como en Estados Unidos.</h2>
+  <a class="btn lime" href="https://wa.me/5491164506667?text=LISTO" target="_blank" rel="noopener">Estoy listo →</a>
+</div></section>
+
+<footer><div class="wrap">BIM Modeler USA · Lean</div></footer>
+</body>
+</html>
