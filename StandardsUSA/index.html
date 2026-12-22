@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#61228f">
-  <meta name="description" content="Módulo BIM US Standards: entendé cómo se trabaja en el mercado de Estados Unidos. Modelo de Revit, set de planos de referencia y checklist por etapa.">
+  <meta name="description" content="Módulo BIM US Standards: entendé cómo se trabaja en el mercado de Estados Unidos. Set de planos de referencia y checklist por etapa.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Módulo BIM US Standards | BIM REMOTO™">
   <meta property="og:description" content="Entendé cómo se trabaja en el mercado de Estados Unidos. Te llevás un set de planos de referencia y un checklist por etapa.">
@@ -13,147 +13,69 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--forest:#203c32;--green:#355c49;--sage:#b8c8a5;--lime:#dce7b7;--cream:#f6f4ec;--paper:#fffef9;--ink:#1e2923;--muted:#68736b;--line:#dfe3d7;--orange:#db754d;--serif:'Playfair Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--max:1160px}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}.eyebrow:before{content:'';width:20px;height:1px;background:currentColor}.section{padding:105px 0}.section-heading{max-width:720px;margin-bottom:42px}.section-heading h2{font:600 clamp(2.25rem,5vw,4rem)/1.12 var(--serif);letter-spacing:-.035em;margin:12px 0 15px}.section-heading p{color:var(--muted);font-size:1.05rem;max-width:650px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;border:1px solid transparent;border-radius:3px;background:var(--lime);color:var(--forest);font-weight:700;text-decoration:none;transition:.2s}.btn:hover{transform:translateY(-2px);background:#e8efcf}.btn.dark{background:var(--forest);color:white}.btn.dark:hover{background:#2d5142}.btn.outline{background:transparent;border-color:#ffffff70;color:white}.topbar{position:absolute;top:0;left:0;right:0;z-index:4;padding:22px 0;color:white}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:.08em;text-decoration:none}.brand span{color:var(--lime)}.nav-links{display:flex;align-items:center;gap:30px;font-size:.9rem}.nav-links a{text-decoration:none;color:#f5f3e9}.nav-links .btn{color:var(--forest);padding:10px 16px}.hero{position:relative;overflow:hidden;background:var(--forest);color:white;padding:155px 0 88px;min-height:660px}.hero:before,.hero:after{content:'';position:absolute;border:1px solid #a9c59a25;border-radius:50%;width:560px;height:560px;right:-80px;top:40px}.hero:after{width:410px;height:410px;right:-4px;top:115px}.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}.hero .eyebrow{color:var(--lime)}.hero h1{font:600 clamp(3rem,6.2vw,5.5rem)/1.01 var(--serif);letter-spacing:-.045em;margin:20px 0}.hero h1 em{color:var(--lime);font-weight:500}.hero-copy{max-width:600px;color:#d9e0d8;font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.hero-note{margin-top:22px;font-size:.85rem;color:#b8c8bd}.hero-art{position:relative;min-height:420px;display:grid;place-items:center}.orbit{position:absolute;width:360px;height:360px;border:1px solid #c7d5ab55;border-radius:50%}.orbit:before,.orbit:after{content:'';position:absolute;border:1px solid #c7d5ab40;border-radius:50%;inset:28px}.orbit:after{inset:62px}.art-card{position:relative;width:min(360px,90%);padding:27px;background:#f4f1e7;color:var(--forest);box-shadow:16px 20px 0 #172e2760;transform:rotate(-3deg)}.art-card .mini{font-size:.72rem;letter-spacing:.12em;font-weight:700;color:#71816b}.art-card h3{font:600 2rem/1.15 var(--serif);margin:13px 0 18px}.art-card .line{height:1px;background:#d5d9cb;margin:15px 0}.profile{display:flex;gap:13px;align-items:center}.avatar{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--sage);font:600 1.25rem var(--serif)}.profile small{display:block;color:var(--muted)}.stamp{position:absolute;bottom:12px;right:-20px;width:110px;height:110px;border-radius:50%;display:grid;place-items:center;text-align:center;padding:15px;background:var(--orange);color:white;font-size:.72rem;line-height:1.3;font-weight:700;transform:rotate(9deg)}.availability{background:var(--lime);padding:17px 0;color:var(--forest)}.availability-inner{display:flex;align-items:center;justify-content:center;gap:12px;text-align:center;font-weight:700}.availability b{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}.intro{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.intro h2{font:600 clamp(2rem,4vw,3.4rem)/1.12 var(--serif);margin:10px 0}.intro-copy{font-size:1.12rem;color:var(--muted)}.intro-copy strong{color:var(--ink)}.pullquote{border-left:3px solid var(--orange);padding:3px 0 3px 22px;margin:28px 0;color:var(--forest);font:500 1.4rem/1.45 var(--serif)}.market{background:var(--paper)}.cols-2{display:grid;grid-template-columns:1fr 1fr;gap:20px}.panel{padding:32px;background:var(--cream);border:1px solid var(--line)}.panel.new{background:var(--forest);color:white;border-color:var(--forest)}.panel h3{font:600 1.8rem var(--serif);margin:0 0 6px}.panel .sub{color:var(--muted);margin:0 0 22px}.panel.new .sub{color:#c9d3ca}.list{list-style:none;padding:0;margin:0;display:grid;gap:14px}.list li{display:flex;gap:11px;align-items:flex-start}.mark{font-weight:700;color:var(--orange)}.new .mark{color:var(--lime)}.method{background:#e8ecdf}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.step{background:var(--paper);padding:24px;border:1px solid var(--line);min-height:255px}.step-num{color:var(--orange);font:600 2.3rem var(--serif)}.step h3{font:600 1.35rem/1.2 var(--serif);margin:10px 0}.step p{font-size:.94rem;color:var(--muted);margin:0}.support{background:var(--forest);color:white}.support .eyebrow{color:var(--lime)}.support .section-heading p{color:#cfdbd1}.support-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.support-card{border:1px solid #ffffff2c;padding:24px;min-height:200px}.support-card .icon{font-size:1.5rem}.support-card h3{font:600 1.35rem var(--serif);margin:8px 0}.support-card p{color:#d0d9d1;font-size:.93rem;margin:0}.fit-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.fit-card{padding:32px;background:#ece9df}.fit-card.yes{background:#e5ebdd}.fit-card h3{font:600 1.8rem var(--serif);margin:0 0 20px}.values{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center;background:var(--paper)}.values .big{font:600 clamp(2.5rem,5vw,4rem)/1.08 var(--serif);letter-spacing:-.035em}.value-list{display:grid;gap:0}.value{padding:19px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:45px 1fr;gap:12px}.value b{color:var(--orange)}.value p{margin:0}.commit{background:#e8ecdf}.commit-card{max-width:800px;margin:auto;background:var(--paper);padding:42px;border:1px solid var(--line)}.commit-card h3{font:600 2rem var(--serif);margin-top:0}.commit-card p{color:var(--muted)}.pricing{background:var(--forest);color:white}.pricing .eyebrow{color:var(--lime)}.pricing .section-heading p{color:#c9d3ca}.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.price-card{position:relative;background:#f5f2e8;color:var(--ink);padding:28px;display:flex;flex-direction:column}.price-card.featured{background:var(--lime);transform:translateY(-8px)}.tag{font-size:.68rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700;color:var(--green)}.price-card h3{font:600 1.45rem var(--serif);margin:12px 0 4px}.price{font:600 2.3rem var(--serif);color:var(--forest)}.price-card p{font-size:.92rem;color:var(--muted)}.price-card .btn{margin-top:auto}.price-note{max-width:720px;color:#d0d9d1;font-size:.88rem;margin-top:25px}.faq{background:var(--paper)}.faq-list{max-width:850px}.faq details{border-bottom:1px solid var(--line);padding:18px 0}.faq summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}.faq summary:after{content:'+';color:var(--green);font-size:1.25rem}.faq details[open] summary:after{content:'−'}.faq details p{max-width:760px;color:var(--muted);margin:12px 0 2px}.stories{background:#ece9df}.story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.story{background:var(--paper);padding:24px;display:flex;flex-direction:column;min-height:235px}.stars{color:#c9754f;letter-spacing:.12em}.story blockquote{font:500 1.25rem/1.45 var(--serif);margin:14px 0 25px}.story cite{margin-top:auto;color:var(--muted);font-size:.83rem;font-style:normal}.video-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}.video{position:relative;aspect-ratio:16/9;background:#263b31;overflow:hidden}.video iframe{width:100%;height:100%;border:0}.cta-final{background:var(--lime);text-align:center;padding:95px 0}.cta-final h2{font:600 clamp(2.4rem,5vw,4.3rem)/1.08 var(--serif);max-width:820px;margin:15px auto}.cta-final p{color:#526550;max-width:560px;margin:20px auto 27px}.footer{background:#172e27;color:#d6ded6;padding:34px 0;font-size:.82rem}.footer-inner{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.footer p{max-width:720px;color:#aebbb1}.mobile-cta{display:none}
-    @media(max-width:850px){.hero-grid,.intro,.values{grid-template-columns:1fr;gap:35px}.hero{padding-top:130px}.hero-art{min-height:350px}.steps{grid-template-columns:repeat(2,1fr)}.support-grid{grid-template-columns:repeat(2,1fr)}.price-grid{grid-template-columns:1fr}.price-card.featured{transform:none}.story-grid{grid-template-columns:repeat(2,1fr)}.nav-links>a:not(.btn){display:none}}
-    @media(max-width:560px){.wrap{width:min(100% - 34px,var(--max))}.section{padding:72px 0}.topbar{padding:16px 0}.hero{padding:118px 0 65px;min-height:0}.hero h1{font-size:3.1rem}.hero-art{min-height:300px}.orbit{width:290px;height:290px}.stamp{right:0;width:88px;height:88px}.availability-inner{font-size:.9rem}.cols-2,.fit-grid,.video-row{grid-template-columns:1fr}.steps,.support-grid,.story-grid{grid-template-columns:1fr}.step{min-height:0}.commit-card{padding:26px}.nav-links .btn{font-size:.8rem;padding:9px 12px}.footer-inner{display:block}.mobile-cta{position:fixed;z-index:6;bottom:0;left:0;right:0;padding:10px 16px;background:#203c32ed;display:block}.mobile-cta .btn{width:100%;padding:12px}.footer{padding-bottom:90px}}
-  </style>
-  <style>
-    /* Dirección visual basada en la referencia Raíz Digital: violeta, lima, fondos claros y títulos contundentes. */
-    :root{--forest:#61228f;--green:#7228aa;--sage:#efe5f8;--lime:#d6ed42;--cream:#fff;--paper:#fff;--ink:#111111;--muted:#626176;--line:#e9e3ed;--orange:#862bc2;--serif:'Manrope',Arial,sans-serif;--sans:'Manrope',Arial,sans-serif;--max:1320px}
-    body{background:#fff;color:#111;line-height:1.6;font-size:16px}
-    .wrap{width:min(var(--max),calc(100% - 64px))}
-    .section{padding:112px 0}
-    .section-heading{max-width:900px;margin:0 auto 58px;text-align:center}
-    .section-heading h2,.intro h2{font-family:var(--sans);font-weight:800;color:#642293;letter-spacing:-.025em;line-height:1.12}
-    .section-heading h2{font-size:clamp(2.45rem,5vw,4.7rem)}
-    .section-heading p{margin:18px auto 0;font-size:1.16rem;color:#66647c;max-width:820px}
-    .eyebrow{color:#812dc0;font-size:.83rem;letter-spacing:.1em}
-    .eyebrow:before{display:none}
-    .btn{background:#812bc0;color:#fff;border-radius:999px;padding:16px 28px;box-shadow:0 13px 28px #7125a944;font-weight:800}
-    .btn:hover{background:#68219d;color:#fff;transform:translateY(-2px)}
-    .btn.dark{background:#812bc0;color:white}.btn.dark:hover{background:#68219d}
-    .btn.outline{background:#fff;border:2px solid #812bc0;color:#71249f;box-shadow:none}
-    .topbar{position:sticky;top:0;background:#ffffffed;color:#7228aa;padding:14px 0;border-bottom:1px solid #eee9f1;backdrop-filter:blur(14px)}
-    .brand{color:#61228f;letter-spacing:-.03em;font-size:1.25rem;font-weight:800}.brand span{color:#812bc0}
-    .nav-links a{color:#7629a8;font-weight:800}.nav-links .btn{color:#fff;padding:13px 25px}
-    .hero{padding:95px 0 70px;min-height:0;background:radial-gradient(ellipse at 84% 25%,#eee1f7 0,transparent 45%),radial-gradient(ellipse at 8% 88%,#f5f9df 0,transparent 38%),#fff;color:#111}
-    .hero:before,.hero:after{display:none}
-    .hero-grid{display:block;text-align:center}
-    .hero-grid>div:first-child{max-width:1240px;margin:0 auto}
-    .hero .eyebrow{color:#7927aa;font-weight:800}
-    .hero h1{font-family:var(--sans);font-size:clamp(3rem,7vw,6.6rem);font-weight:800;line-height:1.08;letter-spacing:-.025em;color:#111;margin:22px auto 28px;max-width:1300px}
-    .hero h1 em{display:inline-block;background:#842bc0;color:white;padding:0 .13em .07em;border-radius:13px;font-style:normal}
-    .hero-copy{color:#5f5d71;margin:10px auto;max-width:950px;font-size:clamp(1.05rem,1.55vw,1.35rem)}
-    .hero-actions{justify-content:center;margin:29px 0 24px}
-    .hero-note{color:#7629a8;font-weight:700}
-    .hero-art{max-width:1120px;min-height:0;margin:44px auto 0;display:block}
-    .orbit,.art-card,.stamp{display:none}
-    .hero-art:before{content:'Tu experiencia BIM puede abrirte otras oportunidades';display:block;background:#111;color:#fff;border-radius:18px;padding:22px 30px;margin:0 auto 22px;max-width:850px;font-size:clamp(1.15rem,2.4vw,2rem);font-weight:800;letter-spacing:-.04em}
-    .hero-art:after{display:none}
-    .hero-video{display:block;width:100%;aspect-ratio:16/7;border:0;border-radius:22px;background:#17121b;box-shadow:0 20px 48px #54207526}
-    .availability{background:#65228e;color:#fff;padding:18px 0}
-    .availability-inner{gap:13px}.availability-inner>span:first-child{color:var(--lime)}
-    .availability b{font-size:.9rem;letter-spacing:0;text-transform:none}
-    .intro{display:grid;grid-template-columns:1fr;gap:16px;text-align:center;max-width:1020px}
-    .intro h2{font-size:clamp(2.35rem,5.2vw,4.7rem);margin:13px auto;max-width:1050px}
-    .intro-copy{max-width:900px;margin:auto;font-size:1.2rem;color:#646277}
-    .intro-copy strong{color:#7f2bb7}
-    .pullquote{display:inline-block;text-align:left;background:#111;color:#fff;border:0;border-radius:18px;padding:22px 30px;font:800 clamp(1.2rem,2.3vw,2rem)/1.3 var(--sans);margin:20px auto}
-    .market{background:#fff}
-    .panel{border:1px solid #e7e1eb;border-top:4px solid #ccb8da;border-radius:23px;background:#fff;padding:36px}
-    .panel h3,.fit-card h3{font-family:var(--sans);font-weight:800;color:#65248f;letter-spacing:-.04em}
-    .panel.new{background:#f7fae9;color:#1a171d;border:1px solid #e8efc5;border-top:4px solid #cde735}
-    .panel.new .sub{color:#686579}.panel.new .mark{color:#7d2bb5}
-    .list{gap:0}.list li{padding:12px 0;border-bottom:1px solid #e9e6ec}.list li:last-child{border-bottom:0}
-    .method{background:#f5effb}
-    .step{background:#100d14;color:#fff;border:0;border-radius:24px;padding:31px;min-height:270px;box-shadow:0 18px 35px #54207520}
-    .step-num{font-family:var(--sans);font-weight:800;color:#77717b}.step h3{font-family:var(--sans);font-weight:800;color:#d6ed42;letter-spacing:-.04em}.step p{color:#e0dce6}
-    .support{background:#fff;color:#111}.support .eyebrow{color:#812bc0}.support .section-heading p{color:#656277}
-    .support-card{background:white;border:1px solid #e8e3ec;border-radius:20px;min-height:190px;box-shadow:0 10px 28px #291a3510}
-    .support-card h3{color:#672596;font-family:var(--sans);font-weight:800}.support-card p{color:#656277}
-    .fit-card{border-radius:24px;background:#faf5e8;border:1px solid #f0e7d7;padding:34px}
-    .fit-card.yes{background:#812bc0;color:#fff;border:0;box-shadow:0 20px 40px #61228f30}
-    .fit-card.yes h3,.fit-card.yes .list{color:#fff}.fit-card.yes .mark{color:#d6ed42}.fit-card.yes .list li{border-color:#ffffff38}
-    .values{display:block;background:#f5effb}.values-inner{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:center}.values .big{font-family:var(--sans);font-weight:800;color:#632190;letter-spacing:-.025em}
-    .value{border-color:#ddd1e8}.value b{color:#812bc0;font-weight:800}
-    .commit{background:#fff}.commit-card{border:1px solid #e5d8ed;border-radius:24px;box-shadow:0 18px 46px #6c27931b}
-    .commit-card h3{font-family:var(--sans);font-weight:800;letter-spacing:-.045em;color:#632190;font-size:clamp(1.8rem,4vw,3rem)}
-    .commit-card{max-width:none}
-    @media(min-width:851px){.commit-card{display:grid;grid-template-columns:.85fr 1.15fr;grid-template-rows:auto 1fr;column-gap:70px;row-gap:26px;padding:56px}.commit-card h3{margin-bottom:0;line-height:1.12}.commit-text{grid-column:2;grid-row:1/3;align-self:center}.commit-text p:last-child{margin-bottom:0}.commit-card .btn{justify-self:start;align-self:start}}
-    .pricing{background:#f5effb;color:#111}.pricing .eyebrow{color:#812bc0}.pricing .section-heading p{color:#656277}
-    .price-card{border:1px solid #e8e1ed;border-radius:22px;box-shadow:0 12px 30px #32134112}.price-card.featured{background:#812bc0;color:#fff;transform:translateY(-8px)}
-    .price-card.featured .tag,.price-card.featured .price,.price-card.featured p{color:#fff}.price-card.featured .btn{background:#d6ed42;color:#251b2c;box-shadow:none}
-    .price-card h3{font-family:var(--sans);font-weight:800}.price{font-family:var(--sans);font-weight:800;letter-spacing:-.06em}.tag{color:#812bc0}
-    .price-note{color:#5c5969}.faq{background:#fff}.faq summary{font-weight:800;color:#65248f;padding:4px 0}.faq details{padding:20px 0}.faq summary:after{color:#812bc0;font-weight:800}
-    .stories{background:#f5effb}.story{border:1px solid #e8e0ee;border-radius:19px;box-shadow:0 12px 26px #3514420d}.story blockquote{font-family:var(--sans);font-weight:700;letter-spacing:-.02em;color:#27222d}.stars{color:#832bc0}
-    .cta-final{background:linear-gradient(135deg,#812bc0,#61228f);color:#fff}.cta-final .eyebrow{color:#d6ed42}.cta-final h2{font-family:var(--sans);font-weight:800;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2.3rem,4.8vw,4rem)}.cta-final p{color:#f0e8f6}.cta-final .btn{background:#d6ed42;color:#291834;box-shadow:none}
-    .footer{background:#111;color:#fff}.footer p{color:#c5bfca}.footer .brand{color:#fff}.footer .brand span{color:#d6ed42}
-    .mobile-cta{background:#fff;border-top:1px solid #eee5f1;box-shadow:0 -8px 24px #31184116}.mobile-cta .btn{background:#812bc0;color:#fff}
-    @media(max-width:850px){.values-inner{grid-template-columns:1fr;gap:35px}.hero{padding:74px 0 55px}.hero h1{font-size:clamp(3rem,10vw,5.2rem)}.section{padding:82px 0}}
-    @media(max-width:560px){.wrap{width:calc(100% - 34px)}.topbar{padding:10px 0}.brand{font-size:1rem}.nav-links .btn{padding:10px 15px;font-size:.75rem}.hero{padding:58px 0 40px}.hero h1{font-size:2.8rem;letter-spacing:-.015em;line-height:1.1}.hero-art{margin-top:30px}.hero-art:before{padding:17px;font-size:1.15rem}.hero-video{aspect-ratio:4/3}.section{padding:68px 0}.section-heading{margin-bottom:35px}.section-heading h2{font-size:2.4rem}.panel,.fit-card{padding:24px}.price-card.featured{transform:none}}
-  </style>
-  <style>
-    /* Ajustes de lectura: textos alineados a la izquierda en toda la página. */
-    body{text-align:left}
-    .section-heading{text-align:left;margin-left:0;margin-right:0;max-width:none}
-    .section-heading h2{text-wrap:balance}.section-heading p{margin-left:0;margin-right:0}
-    .faq-list{max-width:none}.faq-list details p{max-width:900px}
-    .wrap.intro{max-width:none}.wrap.intro h2{max-width:none;text-wrap:balance}
-    .hero-grid{text-align:left}
-    .hero-grid>div:first-child{margin-left:0;margin-right:0}
-    .hero-copy{margin-left:0;margin-right:0}
-    .hero-actions{justify-content:flex-start}
-    .intro{text-align:left}
-    .intro h2{margin-left:0;margin-right:0}
-    .intro-copy{margin-left:0;margin-right:0}
-    .pullquote{margin-left:0;margin-right:0}
-    .availability-inner{text-align:left;justify-content:flex-start}
-    .cta-final{text-align:left}
-    .cta-final h2,.cta-final p{margin-left:0;margin-right:0}
-    #para-quien .section-heading{width:100%;max-width:none;margin-bottom:58px}
-    #para-quien .section-heading h2{font-size:clamp(2rem,4vw,3.4rem);white-space:nowrap}
-    #para-quien .section-heading p{width:100%;max-width:none;margin-left:0;margin-right:0}
-    @media(max-width:700px){#para-quien .section-heading h2{white-space:normal;font-size:clamp(2rem,7vw,3rem)}}
-  </style>
-  <style>
-    .video-row{align-items:start}.video-card{background:#fff;border:1px solid #e8e0ee;border-radius:18px;padding:12px;box-shadow:0 12px 26px #3514420d}.video-card .video{border-radius:11px}.video-title{margin:9px 3px 1px;color:#632190;font-weight:800;font-size:.95rem}
-  </style>
-  <style>
-    .us-std{background:#fff;padding-top:0}
-    @media(min-width:851px){.steps{grid-template-columns:repeat(3,1fr)}}
-    .us-std-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;background:#100d14;color:#e0dce6;border-radius:28px;padding:48px;box-shadow:0 18px 35px #54207520}
-    .us-std .eyebrow{color:#d6ed42}
-    .us-std h2{font-family:var(--sans);font-weight:800;color:#fff;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2rem,3.6vw,3.2rem);margin:12px 0 14px}
-    .us-std p{font-size:1.15rem;margin:0 0 26px;color:#e0dce6}
-    .us-std .btn{background:#d6ed42;color:#251b2c;box-shadow:none}
-    .us-std-img{margin:0;background:#fff;border-radius:18px;padding:12px}
-    .us-std-img img{display:block;width:100%;height:auto}
-    @media(max-width:850px){.us-std-card{grid-template-columns:1fr;padding:30px;gap:26px}}
-  </style>
-  <style>
-    /* Solo de US Standards: gráficos y láminas. El resto es el CSS de la landing principal. */
-    .hero-art:before{display:none}
-    .sheet{margin:0;background:#fff;border:1px solid #e8e3ec;border-radius:22px;padding:18px;box-shadow:0 20px 48px #54207526}
-    .sheet img{display:block;width:100%;height:auto}
-    .hero .hero-art{max-width:none}.hero-sheets{display:grid;grid-template-columns:1.16fr 1fr;gap:20px;place-items:stretch;min-height:0}
-    .hero-sheets .sheet{display:flex;align-items:center}
-    .chips{display:flex;flex-wrap:wrap;gap:12px;margin:6px 0 24px}
-    .chips span{background:#f5effb;color:#65248f;border:1px solid #dccbe9;border-radius:999px;padding:10px 22px;font-weight:800;font-size:1.2rem}
-    .step .art{display:flex;align-items:center;justify-content:center;background:#fff;border-radius:14px;height:230px;margin-bottom:24px;padding:10px;overflow:hidden}
-    .step .art img,.step .art svg{display:block;width:100%;height:100%;object-fit:contain}
-    .step h3{font-size:1.45rem;line-height:1.2;margin:10px 0}
-    .step.wide{grid-column:1/-1;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center;padding:40px}
-    .step.wide h3{font-size:clamp(1.8rem,3vw,2.6rem)}.step.wide p{font-size:1.1rem}
-    .step.wide .art{height:auto;margin:0;padding:18px}.step.wide .art img{height:auto}
-    .phases{display:flex;gap:10px;margin-top:22px}.phases b{background:#d6ed42;color:#251b2c;border-radius:999px;padding:7px 18px}
-    .goals .list{display:grid;grid-template-columns:1fr 1fr;column-gap:50px}
-    .goals .list li{font-size:1.1rem}.goals .list li:nth-last-child(2){border-bottom:0}
-    .goals .fit-card{padding:30px 44px}
-    #te-llevas .support-card h3{font-size:1.35rem;margin:10px 0}#te-llevas .icon{font-size:2.2rem}
-    @media(max-width:850px){.hero-sheets,.step.wide,.goals .list{grid-template-columns:1fr}.goals .list li:nth-last-child(2){border-bottom:1px solid #ffffff38}.step.wide{padding:28px;gap:26px}.step.wide .art{order:-1}#te-llevas .support-grid{grid-template-columns:1fr}#te-llevas .support-card{min-height:0}}
-    @media(max-width:560px){.goals .fit-card{padding:20px 24px}.chips span{font-size:1rem;padding:8px 16px}.sheet{padding:10px;border-radius:16px}}
-    @media(min-width:561px){.mobile-cta{display:none}}
+    :root{--violet:#812bc0;--violet-dark:#61228f;--lavender:#f5effb;--lime:#d6ed42;--ink:#111;--muted:#626176;--line:#e9e3ed;--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:#fff;color:var(--ink);font-family:'Manrope',Arial,sans-serif;line-height:1.6;font-size:16px}
+    a{color:inherit}
+    .wrap{width:min(var(--max),calc(100% - 64px));margin:auto}
+    .eyebrow{display:inline-block;color:var(--violet);font-size:.83rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+    .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;background:var(--violet);color:#fff;border-radius:999px;padding:16px 28px;box-shadow:0 13px 28px #7125a944;font-weight:800;transition:.2s}
+    .btn:hover{background:#68219d;transform:translateY(-2px)}
+    .topbar{position:sticky;top:0;z-index:10;background:#ffffffed;padding:14px 0;border-bottom:1px solid #eee9f1;backdrop-filter:blur(14px)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{color:var(--violet-dark);letter-spacing:-.03em;font-size:1.25rem;font-weight:800;text-decoration:none}.brand span{color:var(--violet)}
+    .nav-links{display:flex;align-items:center;gap:26px}.nav-links a{color:#7629a8;font-weight:800;text-decoration:none}.nav-links .btn{color:#fff;padding:12px 22px}
+    .hero{padding:96px 0 84px;background:radial-gradient(ellipse at 84% 25%,#eee1f7 0,transparent 45%),radial-gradient(ellipse at 8% 88%,#f5f9df 0,transparent 38%),#fff}
+    .hero h1{font-size:clamp(2.8rem,6.4vw,6rem);font-weight:800;line-height:1.08;letter-spacing:-.025em;margin:20px 0 26px;max-width:1100px}
+    .hero h1 em{display:inline-block;background:var(--violet);color:#fff;padding:0 .13em .07em;border-radius:13px;font-style:normal}
+    .hero p{color:#5f5d71;max-width:820px;font-size:clamp(1.05rem,1.55vw,1.3rem);margin:0 0 30px}
+    .section{padding:104px 0}
+    .section h2{font-weight:800;color:#642293;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2.2rem,4.6vw,4rem);margin:12px 0 18px;text-wrap:balance}
+    .lead{font-size:1.2rem;color:#646277;max-width:860px;margin:0}
+    .lead a{color:var(--violet);font-weight:800}
+    .fit{background:var(--lavender)}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-content:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:16px;box-shadow:0 12px 30px #32134112}
+    .shot{margin:0;background:#fff;border:1px solid #efeaf3;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:8px}
+    .shot.wide{grid-column:1/-1}
+    .shot img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
+    .model{border-radius:24px;padding:32px;display:flex;flex-direction:column}
+    .model .num{font-weight:800;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase}
+    .model h3{font-size:1.6rem;line-height:1.15;letter-spacing:-.035em;margin:10px 0 4px}
+    .model .type{font-size:.9rem;font-weight:700;margin:0 0 18px}
+    .model .hook{font-weight:800;font-size:1.08rem;margin:0 0 10px}
+    .model p{margin:0 0 12px}
+    .model.light{background:#fff;border:1px solid var(--line);color:#2a2530}.model.light .num,.model.light .type{color:#8a8598}.model.light h3{color:#65248f}
+    .model.dark{background:#100d14;color:#e0dce6;box-shadow:0 18px 35px #54207520}.model.dark .num{color:#9d97a3}.model.dark h3,.model.dark .hook{color:var(--lime)}.model.dark .type{color:#b9b2c0}
+    .model.violet{background:var(--violet);color:#f4ecfa;box-shadow:0 20px 40px #61228f30}.model.violet .num{color:#e3cdf3}.model.violet h3,.model.violet .hook{color:var(--lime)}.model.violet .type{color:#e3cdf3}
+    .badge{align-self:flex-start;background:var(--lime);color:#251b2c;font-weight:800;font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:6px 12px;margin-bottom:16px}
+    .teacher{background:var(--lavender)}
+    .cta-final{background:linear-gradient(135deg,#812bc0,#61228f);color:#fff;padding:104px 0}
+    .cta-final .eyebrow{color:var(--lime)}
+    .cta-final h2{font-weight:800;letter-spacing:-.025em;line-height:1.12;font-size:clamp(2.2rem,4.6vw,3.8rem);margin:12px 0 16px;max-width:900px}
+    .cta-final p{color:#f0e8f6;font-size:1.15rem;margin:0 0 30px}
+    .cta-final .btn{background:var(--lime);color:#251b2c;box-shadow:none}
+    .footer{background:#111;color:#c5bfca;padding:36px 0;font-size:.9rem}
+    .footer .brand{color:#fff}.footer .brand span{color:var(--lime)}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .faq{background:var(--lavender)}
+    .faq-list{margin-top:36px;border-top:1px solid #ddd1e8}
+    .faq details{padding:20px 0;border-bottom:1px solid #ddd1e8}
+    .faq summary{cursor:pointer;list-style:none;font-weight:800;color:#65248f;font-size:1.12rem;display:flex;justify-content:space-between;gap:16px}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary:after{content:'+';color:var(--violet);font-size:1.4rem;line-height:1}
+    .faq details[open] summary:after{content:'–'}
+    .faq details p{margin:12px 0 0;color:#5f5d71;max-width:780px}
+    .faq details a{color:var(--violet);font-weight:800}
+    .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:46px}
+    .cards3 .model h3{margin-bottom:14px}.cards3 .model p{margin:0}
+    .get{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:stretch;margin-top:46px}
+    .get-list{display:grid;gap:22px}.get .model{justify-content:center}
+    .story{background:#fff;border:1px solid #e8e0ee;border-radius:20px;padding:28px;display:flex;flex-direction:column;box-shadow:0 12px 26px #3514420d}
+    .story .stars{color:var(--violet);letter-spacing:.1em}.story blockquote{margin:14px 0 24px;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;line-height:1.45;color:#27222d}
+    .story cite{margin-top:auto;font-style:normal;font-size:.86rem;color:var(--muted)}
+    .note{color:var(--muted);font-size:.88rem;margin:24px 0 0}
+    @media(max-width:950px){.cards3,.get{grid-template-columns:1fr}}
+    @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav-links a:not(.btn){display:none}.nav-links .btn{padding:10px 15px;font-size:.75rem}.brand{font-size:1rem}.hero{padding:60px 0 56px}.section,.cta-final{padding:72px 0}.model{padding:26px}}
   </style>
 <!-- Meta Pixel: BIM Remoto - Landing -->
 <script>
@@ -174,20 +96,64 @@ src="https://www.facebook.com/tr?id=1675393350734034&ev=PageView&noscript=1"/></
 <!-- End Meta Pixel -->
 </head>
 <body>
-  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#que-vas-a-aprender">Qué vas a aprender</a><a href="#te-llevas">Qué te llevás</a><a href="#casos">Testimonios</a><a href="#faq">FAQ</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero ver si es para mí</a></div></nav></header>
+  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#que-vas-a-entender">Qué vas a entender</a><a href="#te-llevas">Qué te llevás</a><a href="#faq">FAQ</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero ver si es para mí →</a></div></nav></header>
   <main>
-    <section class="hero" id="inicio"><div class="wrap hero-grid"><div><span class="eyebrow">Módulo BIM US Standards</span><h1>Entendé cómo se trabaja en el mercado de <em>Estados Unidos.</em></h1><p class="hero-copy">Si aprendiste Revit y querés apuntar a USA, te muestro cómo se organiza, se documenta y se entrega un proyecto allá. Te llevás un set de planos de referencia y el checklist de cada etapa.</p><div class="hero-actions"><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero apuntar a Estados Unidos <span>→</span></a><a class="btn outline" href="#que-vas-a-aprender">Ver qué vas a aprender</a></div></div><div class="hero-art hero-sheets"><figure class="sheet"><img src="img/m01-3d-c.webp" alt="Modelo 3D en Revit del proyecto de ejemplo, visto desde dos lados"></figure><figure class="sheet"><img src="img/m01-planta-c.webp" alt="Plantas del proyecto de ejemplo, acotadas en pies y pulgadas"></figure></div></div></section>
-    <section class="section" id="te-pasa"><div class="wrap intro"><div><span class="eyebrow">¿Te pasa esto?</span><h2>Sabés usar Revit, pero Estados Unidos parece otro idioma.</h2></div><div class="intro-copy"><p>Ves una búsqueda y aparecen:</p><div class="chips"><span>Pies y pulgadas</span><span>SD</span><span>DD</span><span>CD</span><span>IBC</span></div><div class="pullquote">No es que te falte capacidad: nadie te mostró cómo se trabaja allá.</div><p>Cuando lo entendés, deja de asustar.</p></div></div></section>
-    <section class="section method" id="que-vas-a-aprender"><div class="wrap"><div class="section-heading"><span class="eyebrow">Qué vas a aprender</span><h2>El mercado americano, explicado simple.</h2></div><div class="steps"><article class="step"><div class="art"><svg viewBox="0 0 320 190" role="img" aria-label="Regla con fracciones de pulgada y una cota en pies y pulgadas"><g stroke="#812bc0" stroke-width="2" fill="none"><path d="M20 50H300M20 38v24M300 38v24M14 56l12-12M294 56l12-12"/></g><rect x="84" y="26" width="152" height="46" fill="#fff"/><text x="160" y="60" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="28" fill="#111">12'-6 1/2"</text><rect x="10" y="92" width="300" height="84" rx="8" fill="#d6ed42"/><g stroke="#251b2c" stroke-width="2"><path d="M20.0 92v46"/><path d="M28.8 92v11"/><path d="M37.5 92v18"/><path d="M46.2 92v11"/><path d="M55.0 92v26"/><path d="M63.8 92v11"/><path d="M72.5 92v18"/><path d="M81.2 92v11"/><path d="M90.0 92v34"/><path d="M98.8 92v11"/><path d="M107.5 92v18"/><path d="M116.2 92v11"/><path d="M125.0 92v26"/><path d="M133.8 92v11"/><path d="M142.5 92v18"/><path d="M151.2 92v11"/><path d="M160.0 92v46"/><path d="M168.8 92v11"/><path d="M177.5 92v18"/><path d="M186.2 92v11"/><path d="M195.0 92v26"/><path d="M203.8 92v11"/><path d="M212.5 92v18"/><path d="M221.2 92v11"/><path d="M230.0 92v34"/><path d="M238.8 92v11"/><path d="M247.5 92v18"/><path d="M256.2 92v11"/><path d="M265.0 92v26"/><path d="M273.8 92v11"/><path d="M282.5 92v18"/><path d="M291.2 92v11"/><path d="M300.0 92v46"/></g><g font-family="Manrope,Arial" font-weight="800" font-size="18" fill="#251b2c" text-anchor="middle"><text x="28" y="164">0</text><text x="90" y="164">1/2</text><text x="160" y="164">1"</text><text x="230" y="164">1 1/2</text><text x="292" y="164">2"</text></g></svg></div><span class="step-num">01</span><h3>Perdele el miedo a pies y pulgadas</h3><p>Unidades, fracciones y tamaños de lámina, para leer y acotar un plano sin dudar.</p></article><article class="step"><div class="art"><svg viewBox="0 0 320 190" role="img" aria-label="La misma lámina en tres etapas: SD, DD y CD"><g transform="translate(8 22)"><rect width="92" height="118" rx="5" fill="#fff" stroke="#812bc0" stroke-width="2.5"/><g fill="none" stroke="#111" stroke-width="2"><path d="M20 38H72V88H20Z"/></g><rect x="16" y="130" width="60" height="28" rx="14" fill="#812bc0"/><text x="46" y="150" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="16" fill="#fff">SD</text></g><g transform="translate(114 22)"><rect width="92" height="118" rx="5" fill="#fff" stroke="#812bc0" stroke-width="2.5"/><g fill="none" stroke="#111" stroke-width="4"><path d="M20 38H72V88H20Z"/></g><g fill="none" stroke="#111" stroke-width="2.5"><path d="M46 38V62M20 62H36M56 62H72"/></g><rect x="16" y="130" width="60" height="28" rx="14" fill="#812bc0"/><text x="46" y="150" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="16" fill="#fff">DD</text></g><g transform="translate(220 22)"><rect width="92" height="118" rx="5" fill="#fff" stroke="#812bc0" stroke-width="2.5"/><g fill="none" stroke="#111" stroke-width="4"><path d="M20 38H72V88H20Z"/></g><g fill="none" stroke="#111" stroke-width="2.5"><path d="M46 38V62M20 62H36M56 62H72"/></g><g stroke="#812bc0" stroke-width="1.5" fill="none"><path d="M20 26H72M20 22v8M46 22v8M72 22v8M10 38V88M6 38h8M6 62h8M6 88h8M8 98H84M60 98V112M8 105H60"/></g><rect x="16" y="130" width="60" height="28" rx="14" fill="#812bc0"/><text x="46" y="150" text-anchor="middle" font-family="Manrope,Arial" font-weight="800" font-size="16" fill="#fff">CD</text></g></svg></div><span class="step-num">02</span><h3>Entendé cómo se entrega un proyecto</h3><p>Fases, estándares, set de planos y una introducción al IBC.</p></article><article class="step"><div class="art"><img src="img/m03-detalle-c.webp" alt="Detalle constructivo de un muro con sus especificaciones" loading="lazy"></div><span class="step-num">03</span><h3>Conocé cómo se construye</h3><p>Wood frame, concrete y steel framing, y cómo cambian tu documentación.</p></article><article class="step wide"><div><span class="step-num">04</span><h3>Aprendé a documentar</h3><p>Ves un proyecto completo en SD, DD y CD, y lo aplicás en el tuyo, en Revit.</p><div class="phases"><b>SD</b><b>DD</b><b>CD</b></div></div><div class="art"><img src="img/m03-planta.webp" alt="First floor plan con cotas en sistema imperial" loading="lazy"></div></article></div></div></section>
-    <section class="section goals" id="que-vas-a-lograr"><div class="wrap"><div class="section-heading"><h2>Qué vas a lograr</h2></div><article class="fit-card yes"><ul class="list"><li><span class="mark">✓</span><span>Leer y acotar un plano en pies y pulgadas sin dudar.</span></li><li><span class="mark">✓</span><span>Saber qué se entrega en SD, DD y CD.</span></li><li><span class="mark">✓</span><span>Entender cómo se construye allá y qué es el IBC.</span></li><li><span class="mark">✓</span><span>Documentar tu propio proyecto en Revit como se hace allá.</span></li><li><span class="mark">✓</span><span>Sumar ese proyecto a tu portfolio.</span></li><li><span class="mark">✓</span><span>Hablar de tu trabajo con los términos que usan allá.</span></li></ul></article></div></section>
-    <section class="section support" id="te-llevas" style="padding-top:0"><div class="wrap"><div class="section-heading"><span class="eyebrow">Qué te llevás</span><h2>Tres herramientas para trabajar con criterio.</h2></div><div class="support-grid"><article class="support-card"><span class="icon">🧊</span><h3>Un modelo de Revit</h3><p>Para practicar: lo configurás en pies y pulgadas y armás tus láminas.</p></article><article class="support-card"><span class="icon">📐</span><h3>Un set de planos completo</h3><p>Una referencia real para ver cómo se arma y se ordena la documentación en Estados Unidos.</p></article><article class="support-card"><span class="icon">✅</span><h3>Un checklist por etapa</h3><p>Qué tiene que estar en SD, DD y CD antes de entregar, para revisar tu trabajo con criterio.</p></article></div></div></section>
-    <section class="section us-std" id="con-bim-remoto"><div class="wrap us-std-card"><div><span class="eyebrow">Cómo se suma a BIM REMOTO™</span><h2>Primero te posicionás. Con esto, apuntás a Estados Unidos.</h2><p>BIM REMOTO™ trabaja tu perfil, tu LinkedIn y cómo encontrar oportunidades. Este módulo le suma el conocimiento del mercado americano, para que lo apliques a tu portfolio y lo hables con seguridad en una entrevista o una reunión.</p><a class="btn" href="/">Conocer BIM REMOTO™ →</a></div><figure class="us-std-img"><img src="img/m03-3d-c.webp" alt="Modelo 3D en Revit de un proyecto de Estados Unidos" loading="lazy"></figure></div></section>
-    <section class="section stories" id="casos"><div class="wrap"><div class="section-heading"><span class="eyebrow">Historias de la comunidad</span><h2>Ya dieron el paso a Estados Unidos.</h2><p>Son experiencias individuales de BIM REMOTO™. Los resultados dependen de cada perfil y de su trabajo durante el proceso.</p></div><div class="story-grid"><article class="story"><span class="stars">★★★★★</span><blockquote>“Me ayudaste a armarme. Usé toda la experiencia para conseguir trabajo como contractor. Ahora te hablo desde un aeropuerto en Colombia.”</blockquote><cite>Juanma · Arquitecto · Argentina → US</cite></article><article class="story"><span class="stars">★★★★★</span><blockquote>“Venía tirando currículum y nada. En menos de un mes conseguí el laburo.”</blockquote><cite>Cande · Arquitecta · Argentina → US</cite></article><article class="story"><span class="stars">★★★★★</span><blockquote>“Fue gracias a LinkedIn que salió la oportunidad. Estoy viajando y sigo revisando las clases grabadas.”</blockquote><cite>Nicolás · Arquitecto · Chile → US</cite></article></div></div></section>
-    <section class="section commit" id="quien-ensena"><div class="wrap"><div class="commit-card"><div class="commit-title"><span class="eyebrow">Quién enseña</span><h3>Estuve de los dos lados del mostrador.</h3></div><div class="commit-text"><p>Soy Lean. Empecé como dibujante y llegué a BIM Manager. Trabajé en Estados Unidos y contraté a <strong>más de 200 BIM Modelers</strong>. Te muestro lo que mira el que contrata.</p></div></div></div></section>
-    <section class="section faq" id="faq" style="padding-top:0"><div class="wrap"><div class="section-heading"><span class="eyebrow">Preguntas frecuentes</span><h2>Respuestas claras, sin vueltas.</h2></div><div class="faq-list"><details><summary>¿Es un curso de Revit?</summary><p>No. Es para quienes ya aprendieron Revit y quieren entender cómo se usa en Estados Unidos.</p></details><details><summary>¿Lo puedo hacer sin BIM REMOTO™?</summary><p>Está pensado para sumarse a la mentoría. En la llamada vemos tu caso.</p></details><details><summary>¿Necesito inglés?</summary><p>El módulo es en español, con subtítulos en inglés para que lo practiques. Para trabajar con equipos de Estados Unidos vas a necesitar escribir y leer en inglés, y con un nivel medio ya podés comenzar.</p></details><details><summary>¿Cuál es la inversión?</summary><p>Te la cuento en la llamada, después de ver si este módulo es para vos.</p></details></div></div></section>
-    <section class="cta-final" id="contacto"><div class="wrap"><span class="eyebrow">Tu siguiente paso</span><h2>¿Estados Unidos es para vos? Veámoslo juntos.</h2><p>Escribime por WhatsApp, te hago unas preguntas y, si tiene sentido, coordinamos una llamada.</p><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero ver si es para mí →</a></div></section>
+    <section class="hero" id="inicio"><div class="wrap">
+      <span class="eyebrow">Módulo BIM US Standards</span>
+      <h1>Entendé cómo se trabaja en el mercado de <em>Estados Unidos.</em></h1>
+      <p>Si aprendiste Revit y querés apuntar a USA, te muestro cómo se organiza, se documenta y se entrega un proyecto allá. Te llevás un set de planos de referencia y el checklist de cada etapa.</p>
+      <a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero apuntar a Estados Unidos →</a>
+    </div></section>
+
+    <section class="section fit" id="te-pasa"><div class="wrap">
+      <span class="eyebrow">¿Te pasa esto?</span>
+      <h2>Sabés usar Revit, pero Estados Unidos parece otro idioma.</h2>
+      <p class="lead">Ves una búsqueda y aparecen pies y pulgadas, SD, DD, CD, IBC. No es que te falte capacidad: nadie te mostró cómo se trabaja allá. Cuando lo entendés, deja de asustar.</p>
+    </div></section>
+
+    <section class="section " id="que-vas-a-entender"><div class="wrap">
+      <span class="eyebrow">Qué vas a entender</span>
+      <h2>El mercado americano, explicado simple.</h2>
+      <div class="cards3"><article class="model light"><span class="num">01</span><h3>Cómo funciona un proyecto</h3><p>Quién hace qué en un equipo, qué se espera de un BIM Modeler y qué se entrega en cada etapa: SD, DD y CD.</p></article><article class="model dark"><span class="num">02</span><h3>Cómo se documenta</h3><p>Pies y pulgadas sin miedo, láminas, title block, anotación y orden del set, directamente en Revit.</p></article><article class="model violet"><span class="num">03</span><h3>Qué normas aparecen</h3><p>Qué son IBC e IRC, y qué tenés que saber de cada una para moverte con criterio.</p></article></div>
+    </div></section>
+
+    <section class="section fit" id="te-llevas"><div class="wrap">
+      <span class="eyebrow">Qué te llevás</span>
+      <h2>Dos herramientas para trabajar con criterio.</h2>
+      <div class="get"><div class="get-list"><article class="model light"><span class="num">Referencia</span><h3>Un set de planos completo</h3><p>Una referencia real para ver cómo se arma y se ordena la documentación en Estados Unidos.</p></article><article class="model light"><span class="num">Checklist</span><h3>Un checklist por etapa</h3><p>Qué tiene que estar en SD, DD y CD antes de entregar, para revisar tu trabajo con el mismo criterio que usan allá.</p></article></div><div class="gallery"><figure class="shot wide"><img src="img/m03-planta.webp" alt="First floor plan con cotas en sistema imperial" loading="lazy"></figure></div></div>
+    </div></section>
+
+    <section class="section " id="con-bim-remoto"><div class="wrap">
+      <span class="eyebrow">Cómo se suma a BIM REMOTO™</span>
+      <h2>Primero te posicionás. Con esto, apuntás a Estados Unidos.</h2>
+      <p class="lead"><a href="/">BIM REMOTO™</a> trabaja tu perfil, tu LinkedIn y cómo encontrar oportunidades. Este módulo le suma el conocimiento del mercado americano, para que lo apliques a tu portfolio y lo hables con seguridad en una entrevista o una reunión.</p>
+    </div></section>
+
+    <section class="section fit" id="casos"><div class="wrap">
+      <span class="eyebrow">Casos</span>
+      <h2>Ya dieron el paso a Estados Unidos.</h2>
+      <div class="cards3"><article class="story"><span class="stars">★★★★★</span><blockquote>“Me ayudaste a armarme. Usé toda la experiencia para conseguir trabajo como contractor. Ahora te hablo desde un aeropuerto en Colombia.”</blockquote><cite>Juanma · Arquitecto · Argentina → US</cite></article><article class="story"><span class="stars">★★★★★</span><blockquote>“Venía tirando currículum y nada. En menos de un mes conseguí el laburo.”</blockquote><cite>Cande · Arquitecta · Argentina → US</cite></article><article class="story"><span class="stars">★★★★★</span><blockquote>“Fue gracias a LinkedIn que salió la oportunidad. Estoy viajando y sigo revisando las clases grabadas.”</blockquote><cite>Nicolás · Arquitecto · Chile → US</cite></article></div><p class="note">Son experiencias individuales de BIM REMOTO™. Los resultados dependen de cada perfil y de su trabajo durante el proceso.</p>
+    </div></section>
+
+    <section class="section " id="quien-ensena"><div class="wrap">
+      <span class="eyebrow">Quién enseña</span>
+      <h2>Estuve de los dos lados del mostrador.</h2>
+      <p class="lead">Soy Lean. Empecé como dibujante y llegué a BIM Manager. Trabajé en Estados Unidos y contraté a más de 200 BIM Modelers. Te muestro lo que mira el que contrata.</p>
+    </div></section>
+
+    <section class="section faq" id="faq"><div class="wrap">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Respuestas claras, sin vueltas.</h2>
+      <div class="faq-list"><details><summary>¿Es un curso de Revit?</summary><p>No. Es para quienes ya aprendieron Revit y quieren entender cómo se usa en Estados Unidos.</p></details><details><summary>¿Lo puedo hacer sin BIM REMOTO™?</summary><p>Está pensado para sumarse a la mentoría. En la llamada vemos tu caso.</p></details><details><summary>¿Necesito inglés?</summary><p>El módulo es en español, con subtítulos en inglés para que lo practiques. Para trabajar con equipos de Estados Unidos vas a necesitar escribir y leer en inglés, y con un nivel medio ya podés comenzar.</p></details><details><summary>¿Cuál es la inversión?</summary><p>Te la cuento en la llamada, después de ver si este módulo es para vos.</p></details></div>
+    </div></section>
+
+    <section class="cta-final" id="contacto"><div class="wrap">
+      <span class="eyebrow">Tu siguiente paso</span>
+      <h2>¿Estados Unidos es para vos? Veámoslo juntos.</h2>
+      <p>Escribime por WhatsApp, te hago unas preguntas y, si tiene sentido, coordinamos una llamada.</p>
+      <a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero ver si es para mí →</a>
+    </div></section>
   </main>
-  <footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="/">BIM <span>REMOTO™</span></a><p>© 2026 BIM REMOTO™. Todos los derechos reservados.</p></div><a href="#inicio">Volver arriba ↑</a></div></footer>
-  <div class="mobile-cta"><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero apuntar a Estados Unidos →</a></div>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/">BIM <span>REMOTO™</span></a><span>© 2026 BIM REMOTO™. Todos los derechos reservados.</span></div></footer>
 </body>
 </html>
