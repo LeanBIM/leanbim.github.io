@@ -74,7 +74,12 @@
     .story .stars{color:var(--violet);letter-spacing:.1em}.story blockquote{margin:14px 0 24px;font-weight:700;font-size:1.15rem;letter-spacing:-.02em;line-height:1.45;color:#27222d}
     .story cite{margin-top:auto;font-style:normal;font-size:.86rem;color:var(--muted)}
     .note{color:var(--muted);font-size:.88rem;margin:24px 0 0}
-    @media(max-width:950px){.cards3,.get{grid-template-columns:1fr}}
+    .pains{list-style:none;margin:26px 0 30px;padding:0;border-top:1px solid #ddd1e8}
+    .pains li{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid #ddd1e8;font-size:1.2rem;font-weight:600;color:#2a2530}
+    .pains li:before{content:'×';color:var(--violet);font-weight:800;font-size:1.5rem;line-height:1.2}
+    .lead strong{color:var(--violet-dark)}
+    .get.apply{margin-top:22px;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:22px}.apply .model h3{font-size:2rem}.apply .model p{font-size:1.1rem}
+    @media(max-width:950px){.cards3,.get,.get.apply{grid-template-columns:1fr}}
     @media(max-width:560px){.wrap{width:calc(100% - 34px)}.nav-links a:not(.btn){display:none}.nav-links .btn{padding:10px 15px;font-size:.75rem}.brand{font-size:1rem}.hero{padding:60px 0 56px}.section,.cta-final{padding:72px 0}.model{padding:26px}}
   </style>
 <!-- Meta Pixel: BIM Remoto - Landing -->
@@ -96,7 +101,7 @@ src="https://www.facebook.com/tr?id=1675393350734034&ev=PageView&noscript=1"/></
 <!-- End Meta Pixel -->
 </head>
 <body>
-  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#que-vas-a-entender">Qué vas a entender</a><a href="#te-llevas">Qué te llevás</a><a href="#faq">FAQ</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero ver si es para mí →</a></div></nav></header>
+  <header class="topbar"><nav class="wrap nav" aria-label="Navegación principal"><a class="brand" href="/">🌎 BIM <span>REMOTO™</span></a><div class="nav-links"><a href="#que-vas-a-entender">Qué vas a aprender</a><a href="#te-llevas">Qué te llevás</a><a href="#faq">FAQ</a><a class="btn" href="https://wa.me/5491164506667?text=Hola%2C%20Lean.%20Quiero%20informaci%C3%B3n%20del%20m%C3%B3dulo%20BIM%20US%20Standards." target="_blank" rel="noopener noreferrer">Quiero ver si es para mí →</a></div></nav></header>
   <main>
     <section class="hero" id="inicio"><div class="wrap">
       <span class="eyebrow">Módulo BIM US Standards</span>
@@ -107,20 +112,22 @@ src="https://www.facebook.com/tr?id=1675393350734034&ev=PageView&noscript=1"/></
 
     <section class="section fit" id="te-pasa"><div class="wrap">
       <span class="eyebrow">¿Te pasa esto?</span>
-      <h2>Sabés usar Revit, pero Estados Unidos parece otro idioma.</h2>
-      <p class="lead">Ves una búsqueda y aparecen pies y pulgadas, SD, DD, CD, IBC. No es que te falte capacidad: nadie te mostró cómo se trabaja allá. Cuando lo entendés, deja de asustar.</p>
+      <h2>Aprendiste Revit, pero seguís trabajando para el mismo mercado.</h2>
+      <ul class="pains"><li>Hiciste el curso, quizás la diplomatura, y seguís cobrando en pesos.</li><li>Mandás CVs y no te contesta nadie.</li><li>Abrís un plano en pies y pulgadas y sentís que arrancás de cero.</li></ul>
+      <p class="lead"><strong>No te falta capacidad. Nadie te mostró cómo se trabaja allá.</strong></p>
     </div></section>
 
     <section class="section " id="que-vas-a-entender"><div class="wrap">
-      <span class="eyebrow">Qué vas a entender</span>
-      <h2>El mercado americano, explicado simple.</h2>
-      <div class="cards3"><article class="model light"><span class="num">01</span><h3>Cómo funciona un proyecto</h3><p>Quién hace qué en un equipo, qué se espera de un BIM Modeler y qué se entrega en cada etapa: SD, DD y CD.</p></article><article class="model dark"><span class="num">02</span><h3>Cómo se documenta</h3><p>Pies y pulgadas sin miedo, láminas, title block, anotación y orden del set, directamente en Revit.</p></article><article class="model violet"><span class="num">03</span><h3>Qué normas aparecen</h3><p>Qué son IBC e IRC, y qué tenés que saber de cada una para moverte con criterio.</p></article></div>
+      <span class="eyebrow">Qué vas a aprender</span>
+      <h2>Aprendé a documentar con criterio.</h2>
+      <div class="cards3"><article class="model light"><span class="num">01</span><h3>Manejá pies y pulgadas</h3><p>Unidades, fracciones y tamaños de lámina. Leés y acotás un plano sin dudar.</p></article><article class="model dark"><span class="num">02</span><h3>Sabé qué va en cada entrega</h3><p>SD, DD y CD: qué se muestra en cada etapa, cómo se arma el set de planos y qué es el IBC.</p></article><article class="model violet"><span class="num">03</span><h3>Entendé lo que estás dibujando</h3><p>Wood frame, concrete y steel framing: cómo se construye allá y cómo cambia tu documentación.</p></article></div>
+      <div class="get apply"><article class="model dark"><span class="num">04</span><h3>Aplicalo en tu proyecto</h3><p>Ves un proyecto documentado de punta a punta y hacés lo mismo con el tuyo, en Revit.</p></article><div class="gallery"><figure class="shot wide"><img src="img/m01-3d-c.webp" alt="Modelo 3D en Revit del proyecto de ejemplo" loading="lazy"></figure><figure class="shot wide"><img src="img/m01-planta-c.webp" alt="Plantas del proyecto de ejemplo, acotadas en pies y pulgadas" loading="lazy"></figure></div></div>
     </div></section>
 
     <section class="section fit" id="te-llevas"><div class="wrap">
       <span class="eyebrow">Qué te llevás</span>
-      <h2>Dos herramientas para trabajar con criterio.</h2>
-      <div class="get"><div class="get-list"><article class="model light"><span class="num">Referencia</span><h3>Un set de planos completo</h3><p>Una referencia real para ver cómo se arma y se ordena la documentación en Estados Unidos.</p></article><article class="model light"><span class="num">Checklist</span><h3>Un checklist por etapa</h3><p>Qué tiene que estar en SD, DD y CD antes de entregar, para revisar tu trabajo con el mismo criterio que usan allá.</p></article></div><div class="gallery"><figure class="shot wide"><img src="img/m03-planta.webp" alt="First floor plan con cotas en sistema imperial" loading="lazy"></figure></div></div>
+      <h2>Tres herramientas para documentar con criterio.</h2>
+      <div class="get"><div class="get-list"><article class="model light"><span class="num">Modelo</span><h3>Un modelo de Revit</h3><p>Para practicar, pasarlo a pies y pulgadas y armar tus láminas.</p></article><article class="model light"><span class="num">Referencia</span><h3>Un set de planos completo</h3><p>Una referencia real de cómo se ordena la documentación allá.</p></article><article class="model light"><span class="num">Checklist</span><h3>Un checklist por etapa</h3><p>Qué tiene que estar en SD, DD y CD antes de entregar.</p></article></div><div class="gallery"><figure class="shot wide"><img src="img/m03-planta.webp" alt="First floor plan con cotas en sistema imperial" loading="lazy"></figure></div></div>
     </div></section>
 
     <section class="section " id="con-bim-remoto"><div class="wrap">
